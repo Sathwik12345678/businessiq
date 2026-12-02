@@ -1,11 +1,41 @@
 import os,tempfile
 from pathlib import Path
 os.environ['DATABASE_URL']='sqlite:///'+str(Path(tempfile.mkdtemp())/'test.db')
+os.environ['CORS_ORIGINS']='https://businessiq.example/'
 from fastapi.testclient import TestClient
 from app import app
 from io import BytesIO
 import pandas as pd
 client=TestClient(app)
+
+def test_render_probes_and_api_cache_headers():
+    assert client.get('/').json()['service']=='BusinessIQ API'
+    assert client.head('/').status_code==200
+    assert client.head('/').content==b''
+    assert client.head('/api/health').status_code==200
+    response=client.get('/api/health')
+    assert response.json()=={'status':'ok'}
+    assert response.headers['cache-control']=='no-store'
+    assert client.get('/api/dashboard').headers['cache-control']=='no-store'
+
+def test_explicit_cors_origins_and_preflight():
+    headers={'Origin':'https://businessiq.example','Access-Control-Request-Method':'POST','Access-Control-Request-Headers':'authorization,content-type'}
+    response=client.options('/api/auth/demo',headers=headers)
+    assert response.status_code==200
+    assert response.headers['access-control-allow-origin']=='https://businessiq.example'
+    headers['Origin']='https://untrusted.example'
+    response=client.options('/api/auth/demo',headers=headers)
+    assert response.status_code==400
+    assert 'access-control-allow-origin' not in response.headers
+
+def test_health_reports_database_failure_without_exposing_credentials(monkeypatch):
+    from app import engine
+    from sqlalchemy.exc import SQLAlchemyError
+    def unavailable(): raise SQLAlchemyError('secret connection details')
+    monkeypatch.setattr(engine,'connect',unavailable)
+    response=client.get('/api/health')
+    assert response.status_code==503
+    assert response.json()=={'detail':'Database temporarily unavailable'}
 def headers(token): return {'Authorization':'Bearer '+token}
 def reg(name):
     r=client.post('/api/auth/register',json={'name':name,'email':name+'@example.test','password':'test-password-123','organization':name+' Retail'}); assert r.status_code==200,r.text; return headers(r.json()['token'])

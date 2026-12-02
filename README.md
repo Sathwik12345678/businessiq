@@ -115,23 +115,32 @@ The tests use a temporary isolated SQLite database. They cover the demo, KPI rec
 
 ## 6. Deploy frontend to Vercel and API to Render
 
-Push this project to a GitHub repository. Deploy the backend first so you have its public URL, then deploy the frontend.
+The backend is hosted at **https://businessiq-ts8j.onrender.com**. Its `/api/health` endpoint responded successfully during setup. The Vercel frontend has not been deployed yet.
 
-### Render (FastAPI backend)
+### Deploy the frontend
 
-1. In Render, create a PostgreSQL database and copy its **internal** connection URL. Keep the database and API in the same Render region.
-2. Create a Web Service from this repository. Set **Root Directory** to `backend`, **Build Command** to `pip install -r requirements.txt`, and **Start Command** to `uvicorn app:app --host 0.0.0.0 --port $PORT`. Python 3.12 is recommended.
-3. Add `DATABASE_URL` with the PostgreSQL internal connection URL. The app converts Render's normal `postgresql://` URL to the installed psycopg driver automatically.
-4. Add `CORS_ORIGINS` with your Vercel production origin, such as `https://your-app.vercel.app` (no trailing slash). You can include multiple comma-separated origins, including a custom domain.
-5. Deploy, then check `https://YOUR-API.onrender.com/api/health` for `{"status":"ok"}`. The same settings are included in `render.yaml`; it asks you to provide the two environment values.
+1. Import `Sathwik12345678/businessiq` from GitHub into Vercel.
+2. Set **Root Directory** to `frontend`, **Framework Preset** to Vite, **Build Command** to `npm run build`, and **Output Directory** to `dist`.
+3. Deploy. No frontend API environment variable is required: `frontend/vercel.json` forwards `/api/*` to `https://businessiq-ts8j.onrender.com/api/*`.
+4. Open `https://YOUR-VERCEL-SITE/api/health`. It must return `{"status":"ok"}`. Then launch the demo and check a report download.
 
-### Vercel (React/Vite frontend)
+Vercel builds deliberately use same-origin `/api` requests, even if an old `VITE_API_BASE_URL` variable is present. This also supports preview domains without opening CORS to every website. Auth headers, query parameters, file uploads and report downloads use the same route. API responses are marked `no-store` so personal workspace results are not cached.
 
-1. Import the same GitHub repository into Vercel. Set **Root Directory** to `frontend` and use the Vite defaults: build command `npm run build`, output directory `dist`.
-2. Add the environment variable `VITE_API_BASE_URL` set to your Render API origin, such as `https://your-api.onrender.com` (no trailing slash). Vite embeds this value during the build, so redeploy after changing it.
-3. Deploy and open the Vercel URL. If the browser reports a CORS error, update Render's `CORS_ORIGINS` to exactly match the frontend origin, then redeploy/restart the API.
+If you leave the Vercel root at the repository root, the top-level `vercel.json` also includes the frontend install/build commands and the same API rewrite. Prefer the `frontend` root setup above. If the backend address changes, update the destination in both Vercel configuration files and redeploy.
 
-Use a Render PostgreSQL database for deployed data; the local SQLite file is not durable across many hosted service setups. Do not put database URLs, passwords, or API keys in source control. Render's free services may sleep or have storage/usage limits, so check the current plan details before relying on it for important data.
+### Render settings
+
+Your existing service uses **Docker**. Keep `backend` as the root and use its Dockerfile. The updated Docker command listens on Render's `$PORT` (falling back to 8000 for local Docker Compose). `/` now supports GET and HEAD, and the health check is `/api/health`.
+
+For persistent hosted data, create Render PostgreSQL in the same region and set **DATABASE_URL** to its internal connection URL. The app normalizes the URL to the installed psycopg driver. A new PostgreSQL database starts empty; local or previous SQLite data is not migrated automatically. SQLite inside the default Render container does not provide durable storage across redeploys.
+
+The included `render.yaml` remains an alternative **native Python** deployment recipe. It does not change the runtime of an existing Docker service. Do not create a second service unless you intend to do so. In a native Python service use `pip install -r requirements.txt` and `uvicorn app:app --host 0.0.0.0 --port $PORT`.
+
+### Other hosts and local development
+
+Local `npm.cmd run dev` still proxies `/api` to `http://127.0.0.1:8000`. For a non-Vercel frontend you can set `VITE_API_BASE_URL` to a backend origin; set `CORS_ORIGINS` on that backend to the exact frontend origin. Multiple origins can be comma-separated. The Vercel proxy does not require this cross-origin setup.
+
+Optional `OPENAI_API_KEY` and `OPENAI_MODEL` belong only on the backend. Do not put credentials into frontend variables or source control.
 
 ## 7. Files
 

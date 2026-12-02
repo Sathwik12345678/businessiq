@@ -37,7 +37,7 @@ logs=table('audit_logs',Column('id',Integer,primary_key=True),Column('org_id',Fo
 models=table('model_runs',Column('id',Integer,primary_key=True),Column('org_id',ForeignKey('organizations.id'),index=True),Column('created',String(40)),Column('result',Text))
 m.create_all(engine)
 app=FastAPI(title='BusinessIQ API',version='1.0.0')
-cors_origins=[origin.strip() for origin in os.getenv('CORS_ORIGINS','').split(',') if origin.strip()]
+cors_origins=[origin.strip().rstrip('/') for origin in os.getenv('CORS_ORIGINS','').split(',') if origin.strip()]
 if cors_origins:
     app.add_middleware(CORSMiddleware,allow_origins=cors_origins,allow_credentials=False,allow_methods=['*'],allow_headers=['Authorization','Content-Type'])
 ph=PasswordHasher(); MAX_ROWS=100000; MAX_BYTES=12*1024*1024
@@ -73,8 +73,25 @@ class Registration(BaseModel):
     name:str=Field(min_length=2,max_length=120); email:str=Field(min_length=5,max_length=255); password:str=Field(min_length=8,max_length=128); organization:str=Field(min_length=2,max_length=120)
 class Login(BaseModel):
     email:str=Field(max_length=255); password:str=Field(max_length=128)
-@app.get('/api/health')
-def health(): return {'status':'ok'}
+@app.api_route('/',methods=['GET','HEAD'],include_in_schema=False)
+def root():
+    return {'service':'BusinessIQ API','status':'ok','health':'/api/health','docs':'/docs'}
+
+@app.api_route('/api/health',methods=['GET','HEAD'])
+def health():
+    from sqlalchemy.exc import SQLAlchemyError
+    try:
+        with engine.connect() as c: c.execute(select(1))
+    except SQLAlchemyError:
+        raise HTTPException(503,'Database temporarily unavailable')
+    return {'status':'ok'}
+
+@app.middleware('http')
+async def prevent_api_caching(request,call_next):
+    response=await call_next(request)
+    if request.url.path.startswith('/api/'):
+        response.headers['Cache-Control']='no-store'
+    return response
 @app.post('/api/auth/register')
 def register(b:Registration):
     email=b.email.strip().lower()
