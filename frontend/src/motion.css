@@ -1,0 +1,49 @@
+:root{--motion-ease:cubic-bezier(.16,1,.3,1);--motion-quick:180ms;--motion-medium:360ms}
+/* Short, finite transitions. No scroll hijacking or looping decoration. */
+@media(prefers-reduced-motion:no-preference){
+html:not([data-motion=off]) :is(.btn,.biq-button,.icon-btn,.biq-motion,.nav-item,.biq-tabs button){transition:transform var(--motion-medium) var(--motion-ease),background-color var(--motion-quick),border-color var(--motion-quick),color var(--motion-quick),box-shadow var(--motion-medium)}
+html:not([data-motion=off]) :is(.btn,.biq-button,.icon-btn):active:not(:disabled){transform:translateY(1px) scale(.97)}
+html:not([data-motion=off]) :is(input,select,.drop-zone){transition:border-color 200ms,box-shadow 200ms,background-color 200ms}
+html:not([data-motion=off]) :is(input,select):focus{box-shadow:0 0 0 4px #7ce9bb12}
+html:not([data-motion=off]) .biq-nav nav a{position:relative}
+html:not([data-motion=off]) .biq-nav nav a:after{content:'';position:absolute;left:0;right:0;bottom:-7px;height:1px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform 300ms var(--motion-ease)}
+html:not([data-motion=off]) .biq-nav nav a:is(:hover,:focus-visible):after{transform:scaleX(1)}
+html:not([data-motion=off]) .biq-tabs button:after{animation:biq-tab-in 350ms var(--motion-ease) both;transform-origin:left}
+html:not([data-motion=off]) .biq-faq details[open] p{animation:biq-detail-in 320ms var(--motion-ease) both}
+html:not([data-motion=off]) .biq-faq summary span{transition:transform 300ms var(--motion-ease)}
+html:not([data-motion=off]) .modal{animation:biq-fade-in 200ms ease-out both}
+html:not([data-motion=off]) .auth-panel{animation:biq-dialog-in 420ms var(--motion-ease) both}
+html:not([data-motion=off]) .sidebar{transition:transform 380ms var(--motion-ease)}
+html:not([data-motion=off]) .mobile-shade{animation:biq-fade-in 200ms ease-out both}
+html:not([data-motion=off]) .nav-indicator{animation:biq-tab-in 300ms var(--motion-ease) both;transform-origin:center}
+html:not([data-motion=off]) .nav-item.active svg{animation:biq-icon-in 350ms var(--motion-ease) both}
+html:not([data-motion=off]) .chart-tooltip{animation:biq-detail-in 160ms ease-out both}
+html:not([data-motion=off]) .bar-track i{transform-origin:left;animation:biq-bar-in 750ms var(--motion-ease) both}
+html:not([data-motion=off]) .bar-row:nth-child(2) i{animation-delay:45ms}
+html:not([data-motion=off]) .bar-row:nth-child(3) i{animation-delay:90ms}
+html:not([data-motion=off]) .bar-row:nth-child(n+4) i{animation-delay:135ms}
+html:not([data-motion=off]) .motion-line{stroke-dasharray:1;animation:biq-line-in 1100ms var(--motion-ease) both}
+html:not([data-motion=off]) .motion-line:nth-of-type(2){animation-delay:100ms}
+html:not([data-motion=off]) .chart-area polygon{animation:biq-fade-in 650ms ease-out both}
+html:not([data-motion=off]) tbody tr{transition:background-color 180ms}
+html:not([data-motion=off]) .workspace,html:not([data-motion=off]) .workspace :is(.sidebar,.topbar,.card,.kpi){transition:transform 380ms var(--motion-ease),background-color 240ms,color 240ms,border-color 240ms,box-shadow 350ms}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+html:not([data-motion=off]) .kpi{transition:transform 350ms var(--motion-ease),border-color 250ms,box-shadow 350ms}
+html:not([data-motion=off]) .kpi:hover{transform:translateY(-3px);border-color:#7ce9bb66;box-shadow:0 14px 35px #0002}
+html:not([data-motion=off]) .nav-item:hover svg{transform:translateX(2px)}
+html:not([data-motion=off]) .nav-item svg{transition:transform 250ms var(--motion-ease)}
+html:not([data-motion=off]) .biq-story-art{transition:border-color 350ms,box-shadow 350ms;border:1px solid transparent}
+html:not([data-motion=off]) .biq-story-art:hover{border-color:#b2eed033;box-shadow:0 20px 60px #0002}
+}
+@keyframes biq-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes biq-dialog-in{from{opacity:0;transform:translateY(16px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes biq-detail-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes biq-icon-in{from{transform:scale(.85)}to{transform:scale(1)}}
+@keyframes biq-tab-in{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes biq-bar-in{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes biq-line-in{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+html[data-motion=off]{scroll-behavior:auto}
+html[data-motion=off] *,html[data-motion=off] *::before,html[data-motion=off] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html[data-motion=off] :is(.btn,.biq-button,.kpi,.feature):hover{transform:none}
+@media(prefers-reduced-motion:reduce){.motion-line{stroke-dasharray:none!important}html{scroll-behavior:auto!important}}

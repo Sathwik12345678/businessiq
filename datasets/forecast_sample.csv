@@ -1,0 +1,1256 @@
+date,order_id,product,category,branch,customer_id,quantity,unit_price,unit_cost,returned
+2026-01-01,SYN-0-0,Atlas Laptop,Electronics,Hyderabad,C095,2,45000,34000,0
+2026-01-01,SYN-0-1,Nova Phone,Electronics,Hyderabad,C087,3,22000,16500,0
+2026-01-01,SYN-0-2,Atlas Laptop,Electronics,Warangal,C005,1,45000,34000,0
+2026-01-01,SYN-0-3,Nova Phone,Electronics,Hyderabad,C072,1,22000,16500,0
+2026-01-02,SYN-1-0,Forma Chair,Home and office,Hyderabad,C058,3,12500,7500,0
+2026-01-02,SYN-1-1,Atlas Laptop,Electronics,Hyderabad,C090,2,45000,34000,0
+2026-01-02,SYN-1-2,Nova Phone,Electronics,Hyderabad,C098,2,22000,16500,0
+2026-01-02,SYN-1-3,Forma Chair,Home and office,Hyderabad,C046,2,12500,7500,0
+2026-01-02,SYN-1-4,Atlas Laptop,Electronics,Warangal,C069,1,45000,34000,0
+2026-01-03,SYN-2-0,Forma Chair,Home and office,Hyderabad,C071,2,12500,7500,0
+2026-01-03,SYN-2-1,Pulse Headset,Accessories,Hyderabad,C091,1,2900,1400,0
+2026-01-03,SYN-2-2,Nova Phone,Electronics,Warangal,C011,1,22000,16500,0
+2026-01-03,SYN-2-3,Forma Chair,Home and office,Warangal,C059,3,12500,7500,0
+2026-01-03,SYN-2-4,Nova Phone,Electronics,Warangal,C046,1,22000,16500,0
+2026-01-03,SYN-2-5,Atlas Laptop,Electronics,Hyderabad,C069,3,45000,34000,0
+2026-01-04,SYN-3-0,Forma Chair,Home and office,Warangal,C035,3,12500,7500,0
+2026-01-04,SYN-3-1,Nova Phone,Electronics,Warangal,C108,1,22000,16500,0
+2026-01-04,SYN-3-2,Atlas Laptop,Electronics,Warangal,C052,2,45000,34000,0
+2026-01-04,SYN-3-3,Pulse Headset,Accessories,Hyderabad,C084,2,2900,1400,0
+2026-01-04,SYN-3-4,Forma Chair,Home and office,Hyderabad,C034,1,12500,7500,0
+2026-01-04,SYN-3-5,Pulse Headset,Accessories,Warangal,C115,3,2900,1400,0
+2026-01-04,SYN-3-6,Nova Phone,Electronics,Hyderabad,C066,2,22000,16500,0
+2026-01-05,SYN-4-0,Atlas Laptop,Electronics,Hyderabad,C020,3,45000,34000,0
+2026-01-05,SYN-4-1,Forma Chair,Home and office,Hyderabad,C050,2,12500,7500,0
+2026-01-05,SYN-4-2,Forma Chair,Home and office,Warangal,C071,1,12500,7500,0
+2026-01-05,SYN-4-3,Atlas Laptop,Electronics,Warangal,C099,3,45000,34000,0
+2026-01-05,SYN-4-4,Pulse Headset,Accessories,Warangal,C021,2,2900,1400,1
+2026-01-05,SYN-4-5,Pulse Headset,Accessories,Hyderabad,C065,1,2900,1400,0
+2026-01-05,SYN-4-6,Pulse Headset,Accessories,Hyderabad,C020,2,2900,1400,0
+2026-01-05,SYN-4-7,Atlas Laptop,Electronics,Warangal,C063,1,45000,34000,0
+2026-01-06,SYN-5-0,Pulse Headset,Accessories,Warangal,C031,1,2900,1400,0
+2026-01-06,SYN-5-1,Atlas Laptop,Electronics,Hyderabad,C094,2,45000,34000,0
+2026-01-06,SYN-5-2,Nova Phone,Electronics,Hyderabad,C085,2,22000,16500,0
+2026-01-06,SYN-5-3,Nova Phone,Electronics,Warangal,C068,3,22000,16500,0
+2026-01-06,SYN-5-4,Nova Phone,Electronics,Hyderabad,C092,2,22000,16500,0
+2026-01-06,SYN-5-5,Pulse Headset,Accessories,Warangal,C116,3,2900,1400,0
+2026-01-06,SYN-5-6,Nova Phone,Electronics,Hyderabad,C009,2,22000,16500,1
+2026-01-06,SYN-5-7,Nova Phone,Electronics,Hyderabad,C001,1,22000,16500,0
+2026-01-06,SYN-5-8,Atlas Laptop,Electronics,Hyderabad,C009,1,45000,34000,0
+2026-01-07,SYN-6-0,Atlas Laptop,Electronics,Hyderabad,C036,3,45000,34000,0
+2026-01-07,SYN-6-1,Nova Phone,Electronics,Warangal,C032,2,22000,16500,0
+2026-01-07,SYN-6-2,Nova Phone,Electronics,Hyderabad,C013,3,22000,16500,0
+2026-01-07,SYN-6-3,Forma Chair,Home and office,Warangal,C060,3,12500,7500,0
+2026-01-07,SYN-6-4,Atlas Laptop,Electronics,Hyderabad,C052,3,45000,34000,0
+2026-01-07,SYN-6-5,Atlas Laptop,Electronics,Hyderabad,C025,1,45000,34000,0
+2026-01-07,SYN-6-6,Nova Phone,Electronics,Warangal,C024,2,22000,16500,0
+2026-01-07,SYN-6-7,Atlas Laptop,Electronics,Warangal,C104,3,45000,34000,0
+2026-01-07,SYN-6-8,Atlas Laptop,Electronics,Hyderabad,C119,1,45000,34000,0
+2026-01-07,SYN-6-9,Forma Chair,Home and office,Warangal,C028,2,12500,7500,0
+2026-01-08,SYN-7-0,Nova Phone,Electronics,Warangal,C001,2,22000,16500,0
+2026-01-08,SYN-7-1,Forma Chair,Home and office,Warangal,C055,3,12500,7500,0
+2026-01-08,SYN-7-2,Forma Chair,Home and office,Hyderabad,C025,2,12500,7500,0
+2026-01-08,SYN-7-3,Atlas Laptop,Electronics,Hyderabad,C096,2,45000,34000,0
+2026-01-09,SYN-8-0,Forma Chair,Home and office,Hyderabad,C008,3,12500,7500,0
+2026-01-09,SYN-8-1,Nova Phone,Electronics,Hyderabad,C077,1,22000,16500,0
+2026-01-09,SYN-8-2,Nova Phone,Electronics,Warangal,C016,3,22000,16500,0
+2026-01-09,SYN-8-3,Atlas Laptop,Electronics,Hyderabad,C054,3,45000,34000,0
+2026-01-09,SYN-8-4,Pulse Headset,Accessories,Warangal,C027,3,2900,1400,0
+2026-01-10,SYN-9-0,Nova Phone,Electronics,Warangal,C051,1,22000,16500,0
+2026-01-10,SYN-9-1,Pulse Headset,Accessories,Warangal,C041,1,2900,1400,1
+2026-01-10,SYN-9-2,Atlas Laptop,Electronics,Hyderabad,C069,1,45000,34000,0
+2026-01-10,SYN-9-3,Nova Phone,Electronics,Warangal,C113,1,22000,16500,0
+2026-01-10,SYN-9-4,Pulse Headset,Accessories,Warangal,C021,2,2900,1400,0
+2026-01-10,SYN-9-5,Pulse Headset,Accessories,Hyderabad,C086,3,2900,1400,0
+2026-01-11,SYN-10-0,Atlas Laptop,Electronics,Hyderabad,C034,1,45000,34000,0
+2026-01-11,SYN-10-1,Nova Phone,Electronics,Warangal,C037,3,22000,16500,0
+2026-01-11,SYN-10-2,Pulse Headset,Accessories,Hyderabad,C088,3,2900,1400,0
+2026-01-11,SYN-10-3,Forma Chair,Home and office,Warangal,C116,1,12500,7500,0
+2026-01-11,SYN-10-4,Forma Chair,Home and office,Warangal,C006,1,12500,7500,0
+2026-01-11,SYN-10-5,Nova Phone,Electronics,Warangal,C021,3,22000,16500,0
+2026-01-11,SYN-10-6,Forma Chair,Home and office,Hyderabad,C015,1,12500,7500,0
+2026-01-12,SYN-11-0,Nova Phone,Electronics,Hyderabad,C107,2,22000,16500,0
+2026-01-12,SYN-11-1,Nova Phone,Electronics,Warangal,C017,1,22000,16500,0
+2026-01-12,SYN-11-2,Atlas Laptop,Electronics,Warangal,C027,3,45000,34000,0
+2026-01-12,SYN-11-3,Atlas Laptop,Electronics,Warangal,C100,3,45000,34000,0
+2026-01-12,SYN-11-4,Forma Chair,Home and office,Hyderabad,C119,1,12500,7500,0
+2026-01-12,SYN-11-5,Nova Phone,Electronics,Warangal,C004,1,22000,16500,0
+2026-01-12,SYN-11-6,Pulse Headset,Accessories,Warangal,C103,3,2900,1400,0
+2026-01-12,SYN-11-7,Nova Phone,Electronics,Warangal,C021,3,22000,16500,0
+2026-01-13,SYN-12-0,Atlas Laptop,Electronics,Warangal,C029,1,45000,34000,0
+2026-01-13,SYN-12-1,Forma Chair,Home and office,Warangal,C040,1,12500,7500,0
+2026-01-13,SYN-12-2,Nova Phone,Electronics,Warangal,C043,2,22000,16500,0
+2026-01-13,SYN-12-3,Pulse Headset,Accessories,Warangal,C083,3,2900,1400,0
+2026-01-13,SYN-12-4,Pulse Headset,Accessories,Hyderabad,C015,2,2900,1400,0
+2026-01-13,SYN-12-5,Pulse Headset,Accessories,Hyderabad,C014,3,2900,1400,0
+2026-01-13,SYN-12-6,Pulse Headset,Accessories,Warangal,C078,3,2900,1400,0
+2026-01-13,SYN-12-7,Nova Phone,Electronics,Warangal,C006,3,22000,16500,0
+2026-01-13,SYN-12-8,Nova Phone,Electronics,Warangal,C056,1,22000,16500,0
+2026-01-14,SYN-13-0,Pulse Headset,Accessories,Warangal,C085,1,2900,1400,0
+2026-01-14,SYN-13-1,Pulse Headset,Accessories,Warangal,C086,2,2900,1400,0
+2026-01-14,SYN-13-2,Pulse Headset,Accessories,Hyderabad,C025,2,2900,1400,0
+2026-01-14,SYN-13-3,Forma Chair,Home and office,Hyderabad,C079,3,12500,7500,0
+2026-01-14,SYN-13-4,Atlas Laptop,Electronics,Warangal,C037,1,45000,34000,0
+2026-01-14,SYN-13-5,Pulse Headset,Accessories,Warangal,C057,2,2900,1400,0
+2026-01-14,SYN-13-6,Forma Chair,Home and office,Hyderabad,C085,1,12500,7500,0
+2026-01-14,SYN-13-7,Pulse Headset,Accessories,Hyderabad,C105,1,2900,1400,0
+2026-01-14,SYN-13-8,Nova Phone,Electronics,Hyderabad,C019,1,22000,16500,0
+2026-01-14,SYN-13-9,Forma Chair,Home and office,Hyderabad,C059,2,12500,7500,0
+2026-01-15,SYN-14-0,Nova Phone,Electronics,Warangal,C064,2,22000,16500,0
+2026-01-15,SYN-14-1,Atlas Laptop,Electronics,Hyderabad,C100,2,45000,34000,0
+2026-01-15,SYN-14-2,Forma Chair,Home and office,Hyderabad,C072,1,12500,7500,0
+2026-01-15,SYN-14-3,Atlas Laptop,Electronics,Warangal,C018,2,45000,34000,0
+2026-01-16,SYN-15-0,Pulse Headset,Accessories,Warangal,C079,3,2900,1400,0
+2026-01-16,SYN-15-1,Forma Chair,Home and office,Warangal,C115,1,12500,7500,0
+2026-01-16,SYN-15-2,Forma Chair,Home and office,Warangal,C034,1,12500,7500,0
+2026-01-16,SYN-15-3,Pulse Headset,Accessories,Warangal,C081,1,2900,1400,0
+2026-01-16,SYN-15-4,Atlas Laptop,Electronics,Warangal,C031,2,45000,34000,0
+2026-01-17,SYN-16-0,Atlas Laptop,Electronics,Hyderabad,C020,1,45000,34000,0
+2026-01-17,SYN-16-1,Nova Phone,Electronics,Hyderabad,C009,2,22000,16500,0
+2026-01-17,SYN-16-2,Forma Chair,Home and office,Warangal,C008,1,12500,7500,0
+2026-01-17,SYN-16-3,Forma Chair,Home and office,Hyderabad,C110,3,12500,7500,0
+2026-01-17,SYN-16-4,Atlas Laptop,Electronics,Warangal,C039,2,45000,34000,0
+2026-01-17,SYN-16-5,Forma Chair,Home and office,Hyderabad,C063,1,12500,7500,0
+2026-01-18,SYN-17-0,Forma Chair,Home and office,Hyderabad,C050,2,12500,7500,0
+2026-01-18,SYN-17-1,Forma Chair,Home and office,Hyderabad,C108,2,12500,7500,0
+2026-01-18,SYN-17-2,Atlas Laptop,Electronics,Warangal,C076,3,45000,34000,0
+2026-01-18,SYN-17-3,Atlas Laptop,Electronics,Warangal,C018,2,45000,34000,0
+2026-01-18,SYN-17-4,Pulse Headset,Accessories,Warangal,C042,1,2900,1400,0
+2026-01-18,SYN-17-5,Pulse Headset,Accessories,Warangal,C036,2,2900,1400,0
+2026-01-18,SYN-17-6,Atlas Laptop,Electronics,Warangal,C003,3,45000,34000,0
+2026-01-19,SYN-18-0,Pulse Headset,Accessories,Hyderabad,C084,1,2900,1400,0
+2026-01-19,SYN-18-1,Atlas Laptop,Electronics,Hyderabad,C032,1,45000,34000,0
+2026-01-19,SYN-18-2,Nova Phone,Electronics,Hyderabad,C017,2,22000,16500,0
+2026-01-19,SYN-18-3,Nova Phone,Electronics,Warangal,C090,2,22000,16500,0
+2026-01-19,SYN-18-4,Nova Phone,Electronics,Hyderabad,C100,1,22000,16500,0
+2026-01-19,SYN-18-5,Atlas Laptop,Electronics,Hyderabad,C119,2,45000,34000,0
+2026-01-19,SYN-18-6,Forma Chair,Home and office,Warangal,C092,1,12500,7500,0
+2026-01-19,SYN-18-7,Nova Phone,Electronics,Hyderabad,C090,2,22000,16500,0
+2026-01-20,SYN-19-0,Atlas Laptop,Electronics,Hyderabad,C045,3,45000,34000,0
+2026-01-20,SYN-19-1,Pulse Headset,Accessories,Hyderabad,C065,3,2900,1400,0
+2026-01-20,SYN-19-2,Forma Chair,Home and office,Warangal,C014,2,12500,7500,0
+2026-01-20,SYN-19-3,Forma Chair,Home and office,Hyderabad,C056,1,12500,7500,0
+2026-01-20,SYN-19-4,Pulse Headset,Accessories,Warangal,C060,2,2900,1400,0
+2026-01-20,SYN-19-5,Pulse Headset,Accessories,Warangal,C110,1,2900,1400,0
+2026-01-20,SYN-19-6,Atlas Laptop,Electronics,Warangal,C113,2,45000,34000,0
+2026-01-20,SYN-19-7,Forma Chair,Home and office,Warangal,C044,1,12500,7500,0
+2026-01-20,SYN-19-8,Pulse Headset,Accessories,Hyderabad,C063,1,2900,1400,0
+2026-01-21,SYN-20-0,Pulse Headset,Accessories,Warangal,C036,3,2900,1400,0
+2026-01-21,SYN-20-1,Pulse Headset,Accessories,Hyderabad,C067,1,2900,1400,0
+2026-01-21,SYN-20-2,Forma Chair,Home and office,Warangal,C072,1,12500,7500,0
+2026-01-21,SYN-20-3,Forma Chair,Home and office,Warangal,C102,1,12500,7500,0
+2026-01-21,SYN-20-4,Nova Phone,Electronics,Warangal,C089,1,22000,16500,0
+2026-01-21,SYN-20-5,Pulse Headset,Accessories,Warangal,C071,3,2900,1400,0
+2026-01-21,SYN-20-6,Pulse Headset,Accessories,Warangal,C090,2,2900,1400,0
+2026-01-21,SYN-20-7,Pulse Headset,Accessories,Hyderabad,C016,3,2900,1400,0
+2026-01-21,SYN-20-8,Atlas Laptop,Electronics,Hyderabad,C025,1,45000,34000,0
+2026-01-21,SYN-20-9,Pulse Headset,Accessories,Warangal,C013,1,2900,1400,0
+2026-01-22,SYN-21-0,Pulse Headset,Accessories,Hyderabad,C039,1,2900,1400,0
+2026-01-22,SYN-21-1,Nova Phone,Electronics,Warangal,C006,1,22000,16500,0
+2026-01-22,SYN-21-2,Nova Phone,Electronics,Warangal,C014,1,22000,16500,0
+2026-01-22,SYN-21-3,Forma Chair,Home and office,Warangal,C057,2,12500,7500,0
+2026-01-23,SYN-22-0,Atlas Laptop,Electronics,Warangal,C111,2,45000,34000,0
+2026-01-23,SYN-22-1,Atlas Laptop,Electronics,Warangal,C063,1,45000,34000,0
+2026-01-23,SYN-22-2,Atlas Laptop,Electronics,Hyderabad,C020,3,45000,34000,0
+2026-01-23,SYN-22-3,Atlas Laptop,Electronics,Hyderabad,C016,3,45000,34000,0
+2026-01-23,SYN-22-4,Nova Phone,Electronics,Warangal,C058,2,22000,16500,0
+2026-01-24,SYN-23-0,Forma Chair,Home and office,Warangal,C073,3,12500,7500,0
+2026-01-24,SYN-23-1,Atlas Laptop,Electronics,Hyderabad,C081,1,45000,34000,0
+2026-01-24,SYN-23-2,Atlas Laptop,Electronics,Hyderabad,C031,1,45000,34000,0
+2026-01-24,SYN-23-3,Nova Phone,Electronics,Hyderabad,C053,2,22000,16500,0
+2026-01-24,SYN-23-4,Forma Chair,Home and office,Warangal,C005,1,12500,7500,0
+2026-01-24,SYN-23-5,Pulse Headset,Accessories,Warangal,C010,3,2900,1400,0
+2026-01-25,SYN-24-0,Pulse Headset,Accessories,Hyderabad,C055,1,2900,1400,0
+2026-01-25,SYN-24-1,Nova Phone,Electronics,Warangal,C106,1,22000,16500,0
+2026-01-25,SYN-24-2,Nova Phone,Electronics,Warangal,C077,3,22000,16500,0
+2026-01-25,SYN-24-3,Pulse Headset,Accessories,Warangal,C016,2,2900,1400,0
+2026-01-25,SYN-24-4,Forma Chair,Home and office,Warangal,C065,3,12500,7500,0
+2026-01-25,SYN-24-5,Atlas Laptop,Electronics,Hyderabad,C114,2,45000,34000,0
+2026-01-25,SYN-24-6,Pulse Headset,Accessories,Hyderabad,C012,1,2900,1400,0
+2026-01-26,SYN-25-0,Atlas Laptop,Electronics,Warangal,C074,1,45000,34000,0
+2026-01-26,SYN-25-1,Nova Phone,Electronics,Warangal,C067,3,22000,16500,0
+2026-01-26,SYN-25-2,Pulse Headset,Accessories,Hyderabad,C075,2,2900,1400,0
+2026-01-26,SYN-25-3,Forma Chair,Home and office,Hyderabad,C061,2,12500,7500,0
+2026-01-26,SYN-25-4,Pulse Headset,Accessories,Hyderabad,C110,1,2900,1400,0
+2026-01-26,SYN-25-5,Forma Chair,Home and office,Warangal,C085,2,12500,7500,0
+2026-01-26,SYN-25-6,Atlas Laptop,Electronics,Warangal,C012,2,45000,34000,0
+2026-01-26,SYN-25-7,Atlas Laptop,Electronics,Warangal,C111,3,45000,34000,0
+2026-01-27,SYN-26-0,Atlas Laptop,Electronics,Warangal,C053,1,45000,34000,0
+2026-01-27,SYN-26-1,Pulse Headset,Accessories,Warangal,C081,2,2900,1400,0
+2026-01-27,SYN-26-2,Nova Phone,Electronics,Warangal,C071,1,22000,16500,0
+2026-01-27,SYN-26-3,Forma Chair,Home and office,Warangal,C016,1,12500,7500,0
+2026-01-27,SYN-26-4,Nova Phone,Electronics,Hyderabad,C040,3,22000,16500,1
+2026-01-27,SYN-26-5,Forma Chair,Home and office,Hyderabad,C029,1,12500,7500,0
+2026-01-27,SYN-26-6,Atlas Laptop,Electronics,Hyderabad,C064,3,45000,34000,0
+2026-01-27,SYN-26-7,Pulse Headset,Accessories,Warangal,C107,2,2900,1400,0
+2026-01-27,SYN-26-8,Nova Phone,Electronics,Warangal,C071,1,22000,16500,0
+2026-01-28,SYN-27-0,Nova Phone,Electronics,Hyderabad,C036,2,22000,16500,0
+2026-01-28,SYN-27-1,Pulse Headset,Accessories,Hyderabad,C037,3,2900,1400,0
+2026-01-28,SYN-27-2,Forma Chair,Home and office,Hyderabad,C058,3,12500,7500,0
+2026-01-28,SYN-27-3,Pulse Headset,Accessories,Warangal,C059,2,2900,1400,0
+2026-01-28,SYN-27-4,Nova Phone,Electronics,Warangal,C030,2,22000,16500,0
+2026-01-28,SYN-27-5,Forma Chair,Home and office,Warangal,C050,3,12500,7500,0
+2026-01-28,SYN-27-6,Nova Phone,Electronics,Warangal,C005,1,22000,16500,0
+2026-01-28,SYN-27-7,Pulse Headset,Accessories,Hyderabad,C112,2,2900,1400,0
+2026-01-28,SYN-27-8,Forma Chair,Home and office,Hyderabad,C093,1,12500,7500,0
+2026-01-28,SYN-27-9,Nova Phone,Electronics,Hyderabad,C061,2,22000,16500,0
+2026-01-29,SYN-28-0,Forma Chair,Home and office,Hyderabad,C110,2,12500,7500,0
+2026-01-29,SYN-28-1,Forma Chair,Home and office,Warangal,C081,3,12500,7500,0
+2026-01-29,SYN-28-2,Forma Chair,Home and office,Hyderabad,C080,1,12500,7500,0
+2026-01-29,SYN-28-3,Pulse Headset,Accessories,Hyderabad,C096,1,2900,1400,0
+2026-01-30,SYN-29-0,Atlas Laptop,Electronics,Hyderabad,C057,1,45000,34000,0
+2026-01-30,SYN-29-1,Atlas Laptop,Electronics,Hyderabad,C042,1,45000,34000,0
+2026-01-30,SYN-29-2,Pulse Headset,Accessories,Warangal,C019,1,2900,1400,0
+2026-01-30,SYN-29-3,Nova Phone,Electronics,Hyderabad,C023,1,22000,16500,0
+2026-01-30,SYN-29-4,Forma Chair,Home and office,Hyderabad,C064,3,12500,7500,0
+2026-01-31,SYN-30-0,Forma Chair,Home and office,Warangal,C059,2,12500,7500,0
+2026-01-31,SYN-30-1,Forma Chair,Home and office,Warangal,C087,3,12500,7500,0
+2026-01-31,SYN-30-2,Forma Chair,Home and office,Warangal,C076,2,12500,7500,0
+2026-01-31,SYN-30-3,Forma Chair,Home and office,Warangal,C059,2,12500,7500,0
+2026-01-31,SYN-30-4,Forma Chair,Home and office,Warangal,C014,1,12500,7500,0
+2026-01-31,SYN-30-5,Pulse Headset,Accessories,Warangal,C090,2,2900,1400,1
+2026-02-01,SYN-31-0,Forma Chair,Home and office,Warangal,C002,3,12500,7500,0
+2026-02-01,SYN-31-1,Atlas Laptop,Electronics,Warangal,C107,2,45000,34000,0
+2026-02-01,SYN-31-2,Nova Phone,Electronics,Warangal,C029,3,22000,16500,0
+2026-02-01,SYN-31-3,Pulse Headset,Accessories,Hyderabad,C081,1,2900,1400,0
+2026-02-01,SYN-31-4,Atlas Laptop,Electronics,Warangal,C101,2,45000,34000,1
+2026-02-01,SYN-31-5,Pulse Headset,Accessories,Hyderabad,C012,2,2900,1400,0
+2026-02-01,SYN-31-6,Forma Chair,Home and office,Hyderabad,C026,1,12500,7500,0
+2026-02-02,SYN-32-0,Pulse Headset,Accessories,Warangal,C107,1,2900,1400,0
+2026-02-02,SYN-32-1,Forma Chair,Home and office,Warangal,C096,2,12500,7500,0
+2026-02-02,SYN-32-2,Forma Chair,Home and office,Hyderabad,C019,1,12500,7500,0
+2026-02-02,SYN-32-3,Forma Chair,Home and office,Warangal,C012,2,12500,7500,1
+2026-02-02,SYN-32-4,Atlas Laptop,Electronics,Warangal,C048,3,45000,34000,0
+2026-02-02,SYN-32-5,Pulse Headset,Accessories,Warangal,C106,3,2900,1400,0
+2026-02-02,SYN-32-6,Atlas Laptop,Electronics,Hyderabad,C061,1,45000,34000,0
+2026-02-02,SYN-32-7,Pulse Headset,Accessories,Hyderabad,C083,1,2900,1400,0
+2026-02-03,SYN-33-0,Forma Chair,Home and office,Warangal,C084,2,12500,7500,0
+2026-02-03,SYN-33-1,Atlas Laptop,Electronics,Hyderabad,C039,2,45000,34000,0
+2026-02-03,SYN-33-2,Nova Phone,Electronics,Hyderabad,C050,2,22000,16500,0
+2026-02-03,SYN-33-3,Forma Chair,Home and office,Hyderabad,C114,2,12500,7500,0
+2026-02-03,SYN-33-4,Forma Chair,Home and office,Warangal,C036,1,12500,7500,0
+2026-02-03,SYN-33-5,Nova Phone,Electronics,Warangal,C057,1,22000,16500,0
+2026-02-03,SYN-33-6,Atlas Laptop,Electronics,Warangal,C070,3,45000,34000,0
+2026-02-03,SYN-33-7,Forma Chair,Home and office,Warangal,C025,1,12500,7500,0
+2026-02-03,SYN-33-8,Forma Chair,Home and office,Hyderabad,C085,1,12500,7500,0
+2026-02-04,SYN-34-0,Atlas Laptop,Electronics,Hyderabad,C101,2,45000,34000,0
+2026-02-04,SYN-34-1,Nova Phone,Electronics,Hyderabad,C009,3,22000,16500,0
+2026-02-04,SYN-34-2,Nova Phone,Electronics,Hyderabad,C043,1,22000,16500,0
+2026-02-04,SYN-34-3,Atlas Laptop,Electronics,Warangal,C110,1,45000,34000,0
+2026-02-04,SYN-34-4,Pulse Headset,Accessories,Hyderabad,C015,3,2900,1400,0
+2026-02-04,SYN-34-5,Nova Phone,Electronics,Hyderabad,C046,1,22000,16500,0
+2026-02-04,SYN-34-6,Atlas Laptop,Electronics,Hyderabad,C034,1,45000,34000,0
+2026-02-04,SYN-34-7,Forma Chair,Home and office,Hyderabad,C096,1,12500,7500,0
+2026-02-04,SYN-34-8,Pulse Headset,Accessories,Hyderabad,C058,3,2900,1400,0
+2026-02-04,SYN-34-9,Atlas Laptop,Electronics,Warangal,C059,3,45000,34000,0
+2026-02-05,SYN-35-0,Atlas Laptop,Electronics,Warangal,C109,2,45000,34000,0
+2026-02-05,SYN-35-1,Atlas Laptop,Electronics,Warangal,C092,2,45000,34000,0
+2026-02-05,SYN-35-2,Atlas Laptop,Electronics,Warangal,C078,1,45000,34000,0
+2026-02-05,SYN-35-3,Pulse Headset,Accessories,Warangal,C049,3,2900,1400,0
+2026-02-06,SYN-36-0,Forma Chair,Home and office,Warangal,C013,3,12500,7500,0
+2026-02-06,SYN-36-1,Nova Phone,Electronics,Warangal,C058,1,22000,16500,0
+2026-02-06,SYN-36-2,Forma Chair,Home and office,Warangal,C054,3,12500,7500,0
+2026-02-06,SYN-36-3,Forma Chair,Home and office,Warangal,C086,2,12500,7500,0
+2026-02-06,SYN-36-4,Nova Phone,Electronics,Warangal,C009,1,22000,16500,0
+2026-02-07,SYN-37-0,Atlas Laptop,Electronics,Warangal,C013,3,45000,34000,0
+2026-02-07,SYN-37-1,Nova Phone,Electronics,Hyderabad,C076,3,22000,16500,0
+2026-02-07,SYN-37-2,Atlas Laptop,Electronics,Warangal,C046,3,45000,34000,0
+2026-02-07,SYN-37-3,Forma Chair,Home and office,Hyderabad,C037,3,12500,7500,0
+2026-02-07,SYN-37-4,Atlas Laptop,Electronics,Hyderabad,C020,3,45000,34000,0
+2026-02-07,SYN-37-5,Atlas Laptop,Electronics,Warangal,C109,3,45000,34000,0
+2026-02-08,SYN-38-0,Pulse Headset,Accessories,Hyderabad,C104,2,2900,1400,0
+2026-02-08,SYN-38-1,Atlas Laptop,Electronics,Warangal,C004,1,45000,34000,0
+2026-02-08,SYN-38-2,Pulse Headset,Accessories,Warangal,C045,1,2900,1400,0
+2026-02-08,SYN-38-3,Nova Phone,Electronics,Warangal,C009,1,22000,16500,0
+2026-02-08,SYN-38-4,Atlas Laptop,Electronics,Hyderabad,C096,3,45000,34000,0
+2026-02-08,SYN-38-5,Forma Chair,Home and office,Warangal,C044,1,12500,7500,0
+2026-02-08,SYN-38-6,Pulse Headset,Accessories,Hyderabad,C114,1,2900,1400,0
+2026-02-09,SYN-39-0,Atlas Laptop,Electronics,Hyderabad,C035,2,45000,34000,0
+2026-02-09,SYN-39-1,Forma Chair,Home and office,Warangal,C054,2,12500,7500,0
+2026-02-09,SYN-39-2,Atlas Laptop,Electronics,Warangal,C056,1,45000,34000,0
+2026-02-09,SYN-39-3,Forma Chair,Home and office,Warangal,C006,1,12500,7500,0
+2026-02-09,SYN-39-4,Atlas Laptop,Electronics,Hyderabad,C027,2,45000,34000,0
+2026-02-09,SYN-39-5,Nova Phone,Electronics,Warangal,C038,2,22000,16500,0
+2026-02-09,SYN-39-6,Forma Chair,Home and office,Warangal,C023,1,12500,7500,0
+2026-02-09,SYN-39-7,Nova Phone,Electronics,Warangal,C010,2,22000,16500,0
+2026-02-10,SYN-40-0,Atlas Laptop,Electronics,Warangal,C003,2,45000,34000,0
+2026-02-10,SYN-40-1,Pulse Headset,Accessories,Warangal,C074,2,2900,1400,0
+2026-02-10,SYN-40-2,Forma Chair,Home and office,Warangal,C015,2,12500,7500,1
+2026-02-10,SYN-40-3,Pulse Headset,Accessories,Hyderabad,C103,3,2900,1400,0
+2026-02-10,SYN-40-4,Pulse Headset,Accessories,Hyderabad,C056,1,2900,1400,0
+2026-02-10,SYN-40-5,Forma Chair,Home and office,Hyderabad,C051,2,12500,7500,0
+2026-02-10,SYN-40-6,Nova Phone,Electronics,Warangal,C100,1,22000,16500,0
+2026-02-10,SYN-40-7,Atlas Laptop,Electronics,Hyderabad,C116,2,45000,34000,0
+2026-02-10,SYN-40-8,Nova Phone,Electronics,Hyderabad,C014,1,22000,16500,0
+2026-02-11,SYN-41-0,Nova Phone,Electronics,Hyderabad,C098,3,22000,16500,0
+2026-02-11,SYN-41-1,Forma Chair,Home and office,Warangal,C097,3,12500,7500,0
+2026-02-11,SYN-41-2,Forma Chair,Home and office,Warangal,C111,3,12500,7500,0
+2026-02-11,SYN-41-3,Forma Chair,Home and office,Hyderabad,C061,2,12500,7500,0
+2026-02-11,SYN-41-4,Pulse Headset,Accessories,Hyderabad,C046,3,2900,1400,0
+2026-02-11,SYN-41-5,Forma Chair,Home and office,Warangal,C005,1,12500,7500,0
+2026-02-11,SYN-41-6,Pulse Headset,Accessories,Hyderabad,C083,1,2900,1400,0
+2026-02-11,SYN-41-7,Forma Chair,Home and office,Warangal,C075,3,12500,7500,0
+2026-02-11,SYN-41-8,Atlas Laptop,Electronics,Warangal,C117,3,45000,34000,0
+2026-02-11,SYN-41-9,Pulse Headset,Accessories,Warangal,C065,1,2900,1400,0
+2026-02-12,SYN-42-0,Forma Chair,Home and office,Hyderabad,C104,2,12500,7500,0
+2026-02-12,SYN-42-1,Atlas Laptop,Electronics,Hyderabad,C006,1,45000,34000,0
+2026-02-12,SYN-42-2,Forma Chair,Home and office,Hyderabad,C047,2,12500,7500,0
+2026-02-12,SYN-42-3,Forma Chair,Home and office,Warangal,C100,2,12500,7500,0
+2026-02-13,SYN-43-0,Atlas Laptop,Electronics,Warangal,C009,2,45000,34000,0
+2026-02-13,SYN-43-1,Forma Chair,Home and office,Warangal,C033,3,12500,7500,0
+2026-02-13,SYN-43-2,Nova Phone,Electronics,Warangal,C011,3,22000,16500,0
+2026-02-13,SYN-43-3,Pulse Headset,Accessories,Warangal,C084,3,2900,1400,0
+2026-02-13,SYN-43-4,Nova Phone,Electronics,Hyderabad,C040,3,22000,16500,0
+2026-02-14,SYN-44-0,Pulse Headset,Accessories,Hyderabad,C086,3,2900,1400,0
+2026-02-14,SYN-44-1,Atlas Laptop,Electronics,Warangal,C066,2,45000,34000,1
+2026-02-14,SYN-44-2,Pulse Headset,Accessories,Hyderabad,C028,2,2900,1400,0
+2026-02-14,SYN-44-3,Forma Chair,Home and office,Hyderabad,C029,1,12500,7500,0
+2026-02-14,SYN-44-4,Pulse Headset,Accessories,Hyderabad,C065,3,2900,1400,0
+2026-02-14,SYN-44-5,Atlas Laptop,Electronics,Warangal,C113,3,45000,34000,0
+2026-02-15,SYN-45-0,Forma Chair,Home and office,Hyderabad,C021,1,12500,7500,0
+2026-02-15,SYN-45-1,Nova Phone,Electronics,Warangal,C006,2,22000,16500,0
+2026-02-15,SYN-45-2,Nova Phone,Electronics,Warangal,C079,2,22000,16500,0
+2026-02-15,SYN-45-3,Forma Chair,Home and office,Hyderabad,C069,1,12500,7500,0
+2026-02-15,SYN-45-4,Forma Chair,Home and office,Hyderabad,C048,3,12500,7500,0
+2026-02-15,SYN-45-5,Forma Chair,Home and office,Warangal,C099,2,12500,7500,0
+2026-02-15,SYN-45-6,Forma Chair,Home and office,Hyderabad,C105,1,12500,7500,0
+2026-02-16,SYN-46-0,Nova Phone,Electronics,Warangal,C007,3,22000,16500,0
+2026-02-16,SYN-46-1,Pulse Headset,Accessories,Hyderabad,C092,3,2900,1400,0
+2026-02-16,SYN-46-2,Pulse Headset,Accessories,Hyderabad,C098,1,2900,1400,0
+2026-02-16,SYN-46-3,Nova Phone,Electronics,Warangal,C012,1,22000,16500,0
+2026-02-16,SYN-46-4,Pulse Headset,Accessories,Hyderabad,C054,1,2900,1400,0
+2026-02-16,SYN-46-5,Pulse Headset,Accessories,Hyderabad,C050,1,2900,1400,0
+2026-02-16,SYN-46-6,Atlas Laptop,Electronics,Warangal,C013,3,45000,34000,0
+2026-02-16,SYN-46-7,Nova Phone,Electronics,Hyderabad,C005,2,22000,16500,0
+2026-02-17,SYN-47-0,Forma Chair,Home and office,Hyderabad,C098,3,12500,7500,0
+2026-02-17,SYN-47-1,Atlas Laptop,Electronics,Hyderabad,C003,2,45000,34000,0
+2026-02-17,SYN-47-2,Nova Phone,Electronics,Warangal,C015,2,22000,16500,0
+2026-02-17,SYN-47-3,Atlas Laptop,Electronics,Hyderabad,C031,2,45000,34000,0
+2026-02-17,SYN-47-4,Forma Chair,Home and office,Hyderabad,C015,2,12500,7500,0
+2026-02-17,SYN-47-5,Atlas Laptop,Electronics,Hyderabad,C092,1,45000,34000,0
+2026-02-17,SYN-47-6,Atlas Laptop,Electronics,Warangal,C031,3,45000,34000,0
+2026-02-17,SYN-47-7,Atlas Laptop,Electronics,Warangal,C009,3,45000,34000,0
+2026-02-17,SYN-47-8,Atlas Laptop,Electronics,Warangal,C112,2,45000,34000,0
+2026-02-18,SYN-48-0,Forma Chair,Home and office,Warangal,C033,3,12500,7500,1
+2026-02-18,SYN-48-1,Atlas Laptop,Electronics,Warangal,C031,3,45000,34000,0
+2026-02-18,SYN-48-2,Atlas Laptop,Electronics,Warangal,C018,1,45000,34000,0
+2026-02-18,SYN-48-3,Pulse Headset,Accessories,Hyderabad,C107,3,2900,1400,0
+2026-02-18,SYN-48-4,Forma Chair,Home and office,Hyderabad,C104,1,12500,7500,0
+2026-02-18,SYN-48-5,Forma Chair,Home and office,Hyderabad,C038,1,12500,7500,0
+2026-02-18,SYN-48-6,Nova Phone,Electronics,Hyderabad,C041,2,22000,16500,0
+2026-02-18,SYN-48-7,Forma Chair,Home and office,Warangal,C005,3,12500,7500,0
+2026-02-18,SYN-48-8,Pulse Headset,Accessories,Hyderabad,C111,3,2900,1400,0
+2026-02-18,SYN-48-9,Atlas Laptop,Electronics,Warangal,C056,2,45000,34000,0
+2026-02-19,SYN-49-0,Forma Chair,Home and office,Warangal,C024,2,12500,7500,0
+2026-02-19,SYN-49-1,Pulse Headset,Accessories,Warangal,C103,1,2900,1400,0
+2026-02-19,SYN-49-2,Atlas Laptop,Electronics,Warangal,C078,1,45000,34000,0
+2026-02-19,SYN-49-3,Pulse Headset,Accessories,Hyderabad,C011,2,2900,1400,0
+2026-02-20,SYN-50-0,Pulse Headset,Accessories,Warangal,C078,3,2900,1400,0
+2026-02-20,SYN-50-1,Forma Chair,Home and office,Warangal,C058,1,12500,7500,0
+2026-02-20,SYN-50-2,Pulse Headset,Accessories,Warangal,C036,3,2900,1400,0
+2026-02-20,SYN-50-3,Atlas Laptop,Electronics,Hyderabad,C086,3,45000,34000,0
+2026-02-20,SYN-50-4,Nova Phone,Electronics,Hyderabad,C019,3,22000,16500,0
+2026-02-21,SYN-51-0,Forma Chair,Home and office,Hyderabad,C017,1,12500,7500,0
+2026-02-21,SYN-51-1,Pulse Headset,Accessories,Warangal,C050,3,2900,1400,1
+2026-02-21,SYN-51-2,Nova Phone,Electronics,Warangal,C048,2,22000,16500,0
+2026-02-21,SYN-51-3,Atlas Laptop,Electronics,Hyderabad,C068,2,45000,34000,0
+2026-02-21,SYN-51-4,Pulse Headset,Accessories,Hyderabad,C015,1,2900,1400,0
+2026-02-21,SYN-51-5,Forma Chair,Home and office,Warangal,C117,3,12500,7500,0
+2026-02-22,SYN-52-0,Pulse Headset,Accessories,Warangal,C028,3,2900,1400,0
+2026-02-22,SYN-52-1,Forma Chair,Home and office,Hyderabad,C016,1,12500,7500,0
+2026-02-22,SYN-52-2,Forma Chair,Home and office,Hyderabad,C116,3,12500,7500,0
+2026-02-22,SYN-52-3,Atlas Laptop,Electronics,Warangal,C086,2,45000,34000,0
+2026-02-22,SYN-52-4,Pulse Headset,Accessories,Warangal,C109,1,2900,1400,0
+2026-02-22,SYN-52-5,Nova Phone,Electronics,Warangal,C066,1,22000,16500,0
+2026-02-22,SYN-52-6,Nova Phone,Electronics,Hyderabad,C031,2,22000,16500,1
+2026-02-23,SYN-53-0,Pulse Headset,Accessories,Warangal,C103,3,2900,1400,0
+2026-02-23,SYN-53-1,Atlas Laptop,Electronics,Hyderabad,C040,2,45000,34000,0
+2026-02-23,SYN-53-2,Forma Chair,Home and office,Warangal,C099,2,12500,7500,0
+2026-02-23,SYN-53-3,Atlas Laptop,Electronics,Hyderabad,C041,3,45000,34000,0
+2026-02-23,SYN-53-4,Forma Chair,Home and office,Warangal,C017,3,12500,7500,0
+2026-02-23,SYN-53-5,Nova Phone,Electronics,Hyderabad,C056,3,22000,16500,0
+2026-02-23,SYN-53-6,Atlas Laptop,Electronics,Hyderabad,C067,1,45000,34000,0
+2026-02-23,SYN-53-7,Nova Phone,Electronics,Warangal,C091,1,22000,16500,0
+2026-02-24,SYN-54-0,Pulse Headset,Accessories,Hyderabad,C033,1,2900,1400,0
+2026-02-24,SYN-54-1,Pulse Headset,Accessories,Hyderabad,C081,2,2900,1400,0
+2026-02-24,SYN-54-2,Atlas Laptop,Electronics,Hyderabad,C076,3,45000,34000,0
+2026-02-24,SYN-54-3,Pulse Headset,Accessories,Hyderabad,C106,1,2900,1400,0
+2026-02-24,SYN-54-4,Pulse Headset,Accessories,Hyderabad,C099,3,2900,1400,0
+2026-02-24,SYN-54-5,Atlas Laptop,Electronics,Warangal,C114,3,45000,34000,0
+2026-02-24,SYN-54-6,Pulse Headset,Accessories,Warangal,C032,3,2900,1400,0
+2026-02-24,SYN-54-7,Forma Chair,Home and office,Hyderabad,C089,1,12500,7500,0
+2026-02-24,SYN-54-8,Forma Chair,Home and office,Warangal,C060,1,12500,7500,0
+2026-02-25,SYN-55-0,Nova Phone,Electronics,Warangal,C111,3,22000,16500,0
+2026-02-25,SYN-55-1,Pulse Headset,Accessories,Warangal,C017,2,2900,1400,0
+2026-02-25,SYN-55-2,Atlas Laptop,Electronics,Warangal,C031,2,45000,34000,0
+2026-02-25,SYN-55-3,Forma Chair,Home and office,Hyderabad,C019,1,12500,7500,0
+2026-02-25,SYN-55-4,Forma Chair,Home and office,Warangal,C032,1,12500,7500,0
+2026-02-25,SYN-55-5,Pulse Headset,Accessories,Hyderabad,C098,1,2900,1400,0
+2026-02-25,SYN-55-6,Forma Chair,Home and office,Warangal,C113,2,12500,7500,0
+2026-02-25,SYN-55-7,Atlas Laptop,Electronics,Warangal,C065,2,45000,34000,0
+2026-02-25,SYN-55-8,Nova Phone,Electronics,Warangal,C007,1,22000,16500,0
+2026-02-25,SYN-55-9,Forma Chair,Home and office,Warangal,C069,1,12500,7500,0
+2026-02-26,SYN-56-0,Forma Chair,Home and office,Hyderabad,C113,2,12500,7500,0
+2026-02-26,SYN-56-1,Forma Chair,Home and office,Warangal,C006,2,12500,7500,0
+2026-02-26,SYN-56-2,Nova Phone,Electronics,Warangal,C071,2,22000,16500,0
+2026-02-26,SYN-56-3,Forma Chair,Home and office,Warangal,C106,3,12500,7500,0
+2026-02-27,SYN-57-0,Atlas Laptop,Electronics,Hyderabad,C013,2,45000,34000,0
+2026-02-27,SYN-57-1,Pulse Headset,Accessories,Warangal,C097,1,2900,1400,0
+2026-02-27,SYN-57-2,Forma Chair,Home and office,Hyderabad,C006,1,12500,7500,0
+2026-02-27,SYN-57-3,Pulse Headset,Accessories,Warangal,C067,2,2900,1400,0
+2026-02-27,SYN-57-4,Nova Phone,Electronics,Warangal,C079,2,22000,16500,0
+2026-02-28,SYN-58-0,Pulse Headset,Accessories,Warangal,C065,3,2900,1400,0
+2026-02-28,SYN-58-1,Pulse Headset,Accessories,Warangal,C105,1,2900,1400,0
+2026-02-28,SYN-58-2,Atlas Laptop,Electronics,Warangal,C075,2,45000,34000,0
+2026-02-28,SYN-58-3,Atlas Laptop,Electronics,Warangal,C034,3,45000,34000,0
+2026-02-28,SYN-58-4,Nova Phone,Electronics,Hyderabad,C075,2,22000,16500,0
+2026-02-28,SYN-58-5,Forma Chair,Home and office,Hyderabad,C106,3,12500,7500,0
+2026-03-01,SYN-59-0,Atlas Laptop,Electronics,Hyderabad,C003,2,45000,34000,0
+2026-03-01,SYN-59-1,Nova Phone,Electronics,Warangal,C089,1,22000,16500,0
+2026-03-01,SYN-59-2,Forma Chair,Home and office,Hyderabad,C091,1,12500,7500,0
+2026-03-01,SYN-59-3,Pulse Headset,Accessories,Warangal,C068,2,2900,1400,0
+2026-03-01,SYN-59-4,Nova Phone,Electronics,Warangal,C117,3,22000,16500,0
+2026-03-01,SYN-59-5,Pulse Headset,Accessories,Warangal,C079,2,2900,1400,0
+2026-03-01,SYN-59-6,Nova Phone,Electronics,Warangal,C072,2,22000,16500,0
+2026-03-02,SYN-60-0,Pulse Headset,Accessories,Warangal,C091,1,2900,1400,0
+2026-03-02,SYN-60-1,Forma Chair,Home and office,Warangal,C062,2,12500,7500,0
+2026-03-02,SYN-60-2,Pulse Headset,Accessories,Warangal,C016,3,2900,1400,0
+2026-03-02,SYN-60-3,Forma Chair,Home and office,Warangal,C105,2,12500,7500,0
+2026-03-02,SYN-60-4,Nova Phone,Electronics,Warangal,C006,2,22000,16500,0
+2026-03-02,SYN-60-5,Atlas Laptop,Electronics,Warangal,C119,2,45000,34000,0
+2026-03-02,SYN-60-6,Forma Chair,Home and office,Hyderabad,C026,3,12500,7500,0
+2026-03-02,SYN-60-7,Pulse Headset,Accessories,Hyderabad,C014,3,2900,1400,0
+2026-03-03,SYN-61-0,Nova Phone,Electronics,Hyderabad,C007,3,22000,16500,0
+2026-03-03,SYN-61-1,Nova Phone,Electronics,Hyderabad,C007,1,22000,16500,0
+2026-03-03,SYN-61-2,Forma Chair,Home and office,Hyderabad,C088,1,12500,7500,1
+2026-03-03,SYN-61-3,Nova Phone,Electronics,Warangal,C084,2,22000,16500,0
+2026-03-03,SYN-61-4,Nova Phone,Electronics,Warangal,C042,2,22000,16500,0
+2026-03-03,SYN-61-5,Atlas Laptop,Electronics,Hyderabad,C069,3,45000,34000,0
+2026-03-03,SYN-61-6,Atlas Laptop,Electronics,Hyderabad,C054,1,45000,34000,0
+2026-03-03,SYN-61-7,Atlas Laptop,Electronics,Warangal,C101,2,45000,34000,0
+2026-03-03,SYN-61-8,Pulse Headset,Accessories,Hyderabad,C002,2,2900,1400,0
+2026-03-04,SYN-62-0,Atlas Laptop,Electronics,Warangal,C037,2,45000,34000,0
+2026-03-04,SYN-62-1,Forma Chair,Home and office,Hyderabad,C109,3,12500,7500,0
+2026-03-04,SYN-62-2,Nova Phone,Electronics,Hyderabad,C043,1,22000,16500,0
+2026-03-04,SYN-62-3,Pulse Headset,Accessories,Hyderabad,C002,3,2900,1400,0
+2026-03-04,SYN-62-4,Pulse Headset,Accessories,Hyderabad,C023,3,2900,1400,0
+2026-03-04,SYN-62-5,Forma Chair,Home and office,Warangal,C066,2,12500,7500,0
+2026-03-04,SYN-62-6,Atlas Laptop,Electronics,Hyderabad,C018,2,45000,34000,0
+2026-03-04,SYN-62-7,Nova Phone,Electronics,Hyderabad,C034,2,22000,16500,0
+2026-03-04,SYN-62-8,Pulse Headset,Accessories,Warangal,C039,3,2900,1400,0
+2026-03-04,SYN-62-9,Atlas Laptop,Electronics,Warangal,C084,2,45000,34000,0
+2026-03-05,SYN-63-0,Atlas Laptop,Electronics,Hyderabad,C060,2,45000,34000,0
+2026-03-05,SYN-63-1,Pulse Headset,Accessories,Hyderabad,C082,2,2900,1400,0
+2026-03-05,SYN-63-2,Nova Phone,Electronics,Hyderabad,C018,2,22000,16500,0
+2026-03-05,SYN-63-3,Pulse Headset,Accessories,Warangal,C090,3,2900,1400,0
+2026-03-06,SYN-64-0,Nova Phone,Electronics,Hyderabad,C088,3,22000,16500,0
+2026-03-06,SYN-64-1,Atlas Laptop,Electronics,Warangal,C068,3,45000,34000,0
+2026-03-06,SYN-64-2,Atlas Laptop,Electronics,Hyderabad,C107,3,45000,34000,0
+2026-03-06,SYN-64-3,Nova Phone,Electronics,Hyderabad,C022,2,22000,16500,0
+2026-03-06,SYN-64-4,Forma Chair,Home and office,Hyderabad,C088,1,12500,7500,0
+2026-03-07,SYN-65-0,Forma Chair,Home and office,Hyderabad,C116,3,12500,7500,0
+2026-03-07,SYN-65-1,Atlas Laptop,Electronics,Warangal,C017,3,45000,34000,0
+2026-03-07,SYN-65-2,Atlas Laptop,Electronics,Warangal,C087,2,45000,34000,0
+2026-03-07,SYN-65-3,Forma Chair,Home and office,Warangal,C105,1,12500,7500,0
+2026-03-07,SYN-65-4,Atlas Laptop,Electronics,Hyderabad,C055,2,45000,34000,0
+2026-03-07,SYN-65-5,Atlas Laptop,Electronics,Hyderabad,C061,1,45000,34000,0
+2026-03-08,SYN-66-0,Nova Phone,Electronics,Hyderabad,C099,3,22000,16500,0
+2026-03-08,SYN-66-1,Forma Chair,Home and office,Warangal,C115,2,12500,7500,0
+2026-03-08,SYN-66-2,Forma Chair,Home and office,Warangal,C011,3,12500,7500,0
+2026-03-08,SYN-66-3,Nova Phone,Electronics,Warangal,C016,1,22000,16500,0
+2026-03-08,SYN-66-4,Forma Chair,Home and office,Hyderabad,C094,1,12500,7500,0
+2026-03-08,SYN-66-5,Atlas Laptop,Electronics,Warangal,C060,3,45000,34000,0
+2026-03-08,SYN-66-6,Forma Chair,Home and office,Warangal,C106,1,12500,7500,0
+2026-03-09,SYN-67-0,Pulse Headset,Accessories,Hyderabad,C036,1,2900,1400,0
+2026-03-09,SYN-67-1,Atlas Laptop,Electronics,Hyderabad,C104,3,45000,34000,0
+2026-03-09,SYN-67-2,Atlas Laptop,Electronics,Hyderabad,C027,1,45000,34000,0
+2026-03-09,SYN-67-3,Atlas Laptop,Electronics,Warangal,C077,3,45000,34000,0
+2026-03-09,SYN-67-4,Atlas Laptop,Electronics,Hyderabad,C095,1,45000,34000,0
+2026-03-09,SYN-67-5,Nova Phone,Electronics,Hyderabad,C097,1,22000,16500,0
+2026-03-09,SYN-67-6,Pulse Headset,Accessories,Hyderabad,C105,3,2900,1400,0
+2026-03-09,SYN-67-7,Pulse Headset,Accessories,Hyderabad,C039,1,2900,1400,0
+2026-03-10,SYN-68-0,Nova Phone,Electronics,Warangal,C039,2,22000,16500,0
+2026-03-10,SYN-68-1,Nova Phone,Electronics,Warangal,C072,2,22000,16500,0
+2026-03-10,SYN-68-2,Pulse Headset,Accessories,Warangal,C101,3,2900,1400,0
+2026-03-10,SYN-68-3,Forma Chair,Home and office,Warangal,C020,2,12500,7500,0
+2026-03-10,SYN-68-4,Forma Chair,Home and office,Hyderabad,C109,1,12500,7500,0
+2026-03-10,SYN-68-5,Nova Phone,Electronics,Warangal,C118,1,22000,16500,0
+2026-03-10,SYN-68-6,Forma Chair,Home and office,Hyderabad,C050,1,12500,7500,0
+2026-03-10,SYN-68-7,Pulse Headset,Accessories,Hyderabad,C119,2,2900,1400,0
+2026-03-10,SYN-68-8,Atlas Laptop,Electronics,Hyderabad,C007,2,45000,34000,0
+2026-03-11,SYN-69-0,Atlas Laptop,Electronics,Hyderabad,C025,3,45000,34000,0
+2026-03-11,SYN-69-1,Nova Phone,Electronics,Warangal,C027,2,22000,16500,0
+2026-03-11,SYN-69-2,Atlas Laptop,Electronics,Hyderabad,C025,3,45000,34000,0
+2026-03-11,SYN-69-3,Forma Chair,Home and office,Hyderabad,C090,3,12500,7500,0
+2026-03-11,SYN-69-4,Forma Chair,Home and office,Hyderabad,C071,2,12500,7500,0
+2026-03-11,SYN-69-5,Forma Chair,Home and office,Warangal,C069,3,12500,7500,0
+2026-03-11,SYN-69-6,Pulse Headset,Accessories,Warangal,C066,2,2900,1400,0
+2026-03-11,SYN-69-7,Forma Chair,Home and office,Warangal,C118,1,12500,7500,0
+2026-03-11,SYN-69-8,Forma Chair,Home and office,Hyderabad,C073,1,12500,7500,0
+2026-03-11,SYN-69-9,Atlas Laptop,Electronics,Warangal,C071,3,45000,34000,0
+2026-03-12,SYN-70-0,Forma Chair,Home and office,Warangal,C020,1,12500,7500,0
+2026-03-12,SYN-70-1,Forma Chair,Home and office,Hyderabad,C064,3,12500,7500,0
+2026-03-12,SYN-70-2,Pulse Headset,Accessories,Warangal,C098,2,2900,1400,0
+2026-03-12,SYN-70-3,Forma Chair,Home and office,Warangal,C022,3,12500,7500,0
+2026-03-13,SYN-71-0,Nova Phone,Electronics,Hyderabad,C093,3,22000,16500,0
+2026-03-13,SYN-71-1,Atlas Laptop,Electronics,Hyderabad,C108,1,45000,34000,0
+2026-03-13,SYN-71-2,Atlas Laptop,Electronics,Hyderabad,C053,1,45000,34000,0
+2026-03-13,SYN-71-3,Nova Phone,Electronics,Hyderabad,C091,1,22000,16500,1
+2026-03-13,SYN-71-4,Forma Chair,Home and office,Warangal,C008,3,12500,7500,0
+2026-03-14,SYN-72-0,Forma Chair,Home and office,Warangal,C003,1,12500,7500,0
+2026-03-14,SYN-72-1,Forma Chair,Home and office,Hyderabad,C003,3,12500,7500,0
+2026-03-14,SYN-72-2,Pulse Headset,Accessories,Hyderabad,C065,3,2900,1400,0
+2026-03-14,SYN-72-3,Nova Phone,Electronics,Hyderabad,C118,1,22000,16500,0
+2026-03-14,SYN-72-4,Nova Phone,Electronics,Hyderabad,C080,3,22000,16500,0
+2026-03-14,SYN-72-5,Pulse Headset,Accessories,Warangal,C102,2,2900,1400,0
+2026-03-15,SYN-73-0,Forma Chair,Home and office,Warangal,C073,1,12500,7500,0
+2026-03-15,SYN-73-1,Nova Phone,Electronics,Warangal,C088,1,22000,16500,0
+2026-03-15,SYN-73-2,Atlas Laptop,Electronics,Hyderabad,C052,2,45000,34000,0
+2026-03-15,SYN-73-3,Forma Chair,Home and office,Hyderabad,C082,1,12500,7500,0
+2026-03-15,SYN-73-4,Atlas Laptop,Electronics,Warangal,C109,2,45000,34000,0
+2026-03-15,SYN-73-5,Pulse Headset,Accessories,Hyderabad,C115,3,2900,1400,0
+2026-03-15,SYN-73-6,Nova Phone,Electronics,Hyderabad,C116,3,22000,16500,0
+2026-03-16,SYN-74-0,Forma Chair,Home and office,Warangal,C006,1,12500,7500,0
+2026-03-16,SYN-74-1,Pulse Headset,Accessories,Hyderabad,C023,2,2900,1400,1
+2026-03-16,SYN-74-2,Nova Phone,Electronics,Hyderabad,C097,3,22000,16500,0
+2026-03-16,SYN-74-3,Atlas Laptop,Electronics,Warangal,C021,3,45000,34000,0
+2026-03-16,SYN-74-4,Forma Chair,Home and office,Warangal,C050,3,12500,7500,0
+2026-03-16,SYN-74-5,Atlas Laptop,Electronics,Warangal,C007,1,45000,34000,0
+2026-03-16,SYN-74-6,Atlas Laptop,Electronics,Warangal,C078,3,45000,34000,0
+2026-03-16,SYN-74-7,Forma Chair,Home and office,Warangal,C004,3,12500,7500,0
+2026-03-17,SYN-75-0,Forma Chair,Home and office,Warangal,C030,2,12500,7500,0
+2026-03-17,SYN-75-1,Forma Chair,Home and office,Warangal,C024,3,12500,7500,0
+2026-03-17,SYN-75-2,Forma Chair,Home and office,Hyderabad,C099,3,12500,7500,0
+2026-03-17,SYN-75-3,Nova Phone,Electronics,Hyderabad,C011,2,22000,16500,0
+2026-03-17,SYN-75-4,Nova Phone,Electronics,Warangal,C041,2,22000,16500,0
+2026-03-17,SYN-75-5,Atlas Laptop,Electronics,Warangal,C057,2,45000,34000,0
+2026-03-17,SYN-75-6,Atlas Laptop,Electronics,Hyderabad,C012,1,45000,34000,0
+2026-03-17,SYN-75-7,Forma Chair,Home and office,Hyderabad,C004,1,12500,7500,0
+2026-03-17,SYN-75-8,Atlas Laptop,Electronics,Warangal,C111,2,45000,34000,1
+2026-03-18,SYN-76-0,Forma Chair,Home and office,Warangal,C100,1,12500,7500,0
+2026-03-18,SYN-76-1,Nova Phone,Electronics,Hyderabad,C088,2,22000,16500,0
+2026-03-18,SYN-76-2,Pulse Headset,Accessories,Warangal,C035,2,2900,1400,0
+2026-03-18,SYN-76-3,Nova Phone,Electronics,Warangal,C036,2,22000,16500,0
+2026-03-18,SYN-76-4,Atlas Laptop,Electronics,Warangal,C033,1,45000,34000,0
+2026-03-18,SYN-76-5,Forma Chair,Home and office,Hyderabad,C059,1,12500,7500,0
+2026-03-18,SYN-76-6,Atlas Laptop,Electronics,Warangal,C043,3,45000,34000,0
+2026-03-18,SYN-76-7,Pulse Headset,Accessories,Warangal,C043,2,2900,1400,0
+2026-03-18,SYN-76-8,Nova Phone,Electronics,Warangal,C042,3,22000,16500,0
+2026-03-18,SYN-76-9,Nova Phone,Electronics,Warangal,C041,1,22000,16500,0
+2026-03-19,SYN-77-0,Pulse Headset,Accessories,Warangal,C095,3,2900,1400,0
+2026-03-19,SYN-77-1,Nova Phone,Electronics,Warangal,C049,2,22000,16500,0
+2026-03-19,SYN-77-2,Forma Chair,Home and office,Warangal,C015,3,12500,7500,0
+2026-03-19,SYN-77-3,Nova Phone,Electronics,Hyderabad,C094,2,22000,16500,0
+2026-03-20,SYN-78-0,Nova Phone,Electronics,Warangal,C103,2,22000,16500,0
+2026-03-20,SYN-78-1,Atlas Laptop,Electronics,Warangal,C087,2,45000,34000,0
+2026-03-20,SYN-78-2,Pulse Headset,Accessories,Hyderabad,C033,3,2900,1400,0
+2026-03-20,SYN-78-3,Forma Chair,Home and office,Warangal,C010,2,12500,7500,0
+2026-03-20,SYN-78-4,Forma Chair,Home and office,Warangal,C069,3,12500,7500,0
+2026-03-21,SYN-79-0,Forma Chair,Home and office,Hyderabad,C102,2,12500,7500,0
+2026-03-21,SYN-79-1,Atlas Laptop,Electronics,Hyderabad,C099,1,45000,34000,0
+2026-03-21,SYN-79-2,Pulse Headset,Accessories,Hyderabad,C083,3,2900,1400,0
+2026-03-21,SYN-79-3,Forma Chair,Home and office,Warangal,C102,2,12500,7500,0
+2026-03-21,SYN-79-4,Atlas Laptop,Electronics,Warangal,C029,3,45000,34000,0
+2026-03-21,SYN-79-5,Nova Phone,Electronics,Warangal,C048,2,22000,16500,0
+2026-03-22,SYN-80-0,Nova Phone,Electronics,Warangal,C004,2,22000,16500,0
+2026-03-22,SYN-80-1,Forma Chair,Home and office,Hyderabad,C015,3,12500,7500,0
+2026-03-22,SYN-80-2,Pulse Headset,Accessories,Warangal,C059,1,2900,1400,0
+2026-03-22,SYN-80-3,Pulse Headset,Accessories,Warangal,C013,2,2900,1400,0
+2026-03-22,SYN-80-4,Forma Chair,Home and office,Warangal,C009,2,12500,7500,0
+2026-03-22,SYN-80-5,Atlas Laptop,Electronics,Hyderabad,C109,2,45000,34000,0
+2026-03-22,SYN-80-6,Nova Phone,Electronics,Hyderabad,C067,1,22000,16500,0
+2026-03-23,SYN-81-0,Pulse Headset,Accessories,Warangal,C060,1,2900,1400,0
+2026-03-23,SYN-81-1,Nova Phone,Electronics,Hyderabad,C082,3,22000,16500,0
+2026-03-23,SYN-81-2,Atlas Laptop,Electronics,Hyderabad,C058,3,45000,34000,0
+2026-03-23,SYN-81-3,Atlas Laptop,Electronics,Hyderabad,C027,2,45000,34000,0
+2026-03-23,SYN-81-4,Atlas Laptop,Electronics,Hyderabad,C103,3,45000,34000,0
+2026-03-23,SYN-81-5,Pulse Headset,Accessories,Hyderabad,C059,1,2900,1400,0
+2026-03-23,SYN-81-6,Forma Chair,Home and office,Warangal,C077,2,12500,7500,0
+2026-03-23,SYN-81-7,Atlas Laptop,Electronics,Warangal,C046,2,45000,34000,0
+2026-03-24,SYN-82-0,Pulse Headset,Accessories,Hyderabad,C087,1,2900,1400,0
+2026-03-24,SYN-82-1,Nova Phone,Electronics,Warangal,C015,1,22000,16500,0
+2026-03-24,SYN-82-2,Nova Phone,Electronics,Warangal,C054,3,22000,16500,0
+2026-03-24,SYN-82-3,Forma Chair,Home and office,Warangal,C024,2,12500,7500,0
+2026-03-24,SYN-82-4,Nova Phone,Electronics,Hyderabad,C063,2,22000,16500,0
+2026-03-24,SYN-82-5,Pulse Headset,Accessories,Warangal,C080,1,2900,1400,0
+2026-03-24,SYN-82-6,Atlas Laptop,Electronics,Warangal,C018,1,45000,34000,0
+2026-03-24,SYN-82-7,Forma Chair,Home and office,Warangal,C088,2,12500,7500,0
+2026-03-24,SYN-82-8,Forma Chair,Home and office,Warangal,C022,1,12500,7500,0
+2026-03-25,SYN-83-0,Nova Phone,Electronics,Warangal,C005,2,22000,16500,0
+2026-03-25,SYN-83-1,Pulse Headset,Accessories,Hyderabad,C100,2,2900,1400,0
+2026-03-25,SYN-83-2,Forma Chair,Home and office,Hyderabad,C074,1,12500,7500,0
+2026-03-25,SYN-83-3,Pulse Headset,Accessories,Hyderabad,C098,3,2900,1400,0
+2026-03-25,SYN-83-4,Nova Phone,Electronics,Warangal,C014,3,22000,16500,0
+2026-03-25,SYN-83-5,Nova Phone,Electronics,Warangal,C112,1,22000,16500,0
+2026-03-25,SYN-83-6,Pulse Headset,Accessories,Hyderabad,C057,1,2900,1400,0
+2026-03-25,SYN-83-7,Nova Phone,Electronics,Hyderabad,C104,3,22000,16500,0
+2026-03-25,SYN-83-8,Pulse Headset,Accessories,Warangal,C022,3,2900,1400,0
+2026-03-25,SYN-83-9,Nova Phone,Electronics,Hyderabad,C104,1,22000,16500,0
+2026-03-26,SYN-84-0,Pulse Headset,Accessories,Hyderabad,C042,3,2900,1400,0
+2026-03-26,SYN-84-1,Pulse Headset,Accessories,Hyderabad,C018,2,2900,1400,0
+2026-03-26,SYN-84-2,Pulse Headset,Accessories,Hyderabad,C090,1,2900,1400,0
+2026-03-26,SYN-84-3,Pulse Headset,Accessories,Hyderabad,C098,3,2900,1400,0
+2026-03-27,SYN-85-0,Nova Phone,Electronics,Warangal,C081,2,22000,16500,0
+2026-03-27,SYN-85-1,Atlas Laptop,Electronics,Hyderabad,C052,3,45000,34000,0
+2026-03-27,SYN-85-2,Pulse Headset,Accessories,Warangal,C063,2,2900,1400,0
+2026-03-27,SYN-85-3,Atlas Laptop,Electronics,Warangal,C082,3,45000,34000,0
+2026-03-27,SYN-85-4,Atlas Laptop,Electronics,Warangal,C028,2,45000,34000,0
+2026-03-28,SYN-86-0,Forma Chair,Home and office,Warangal,C042,2,12500,7500,0
+2026-03-28,SYN-86-1,Nova Phone,Electronics,Warangal,C101,2,22000,16500,0
+2026-03-28,SYN-86-2,Atlas Laptop,Electronics,Hyderabad,C013,3,45000,34000,0
+2026-03-28,SYN-86-3,Forma Chair,Home and office,Hyderabad,C016,1,12500,7500,0
+2026-03-28,SYN-86-4,Atlas Laptop,Electronics,Warangal,C026,3,45000,34000,0
+2026-03-28,SYN-86-5,Pulse Headset,Accessories,Hyderabad,C112,2,2900,1400,0
+2026-03-29,SYN-87-0,Pulse Headset,Accessories,Warangal,C011,2,2900,1400,0
+2026-03-29,SYN-87-1,Nova Phone,Electronics,Hyderabad,C051,3,22000,16500,0
+2026-03-29,SYN-87-2,Nova Phone,Electronics,Warangal,C084,1,22000,16500,0
+2026-03-29,SYN-87-3,Atlas Laptop,Electronics,Hyderabad,C062,1,45000,34000,0
+2026-03-29,SYN-87-4,Nova Phone,Electronics,Warangal,C002,1,22000,16500,0
+2026-03-29,SYN-87-5,Atlas Laptop,Electronics,Warangal,C089,1,45000,34000,0
+2026-03-29,SYN-87-6,Nova Phone,Electronics,Warangal,C012,3,22000,16500,0
+2026-03-30,SYN-88-0,Atlas Laptop,Electronics,Warangal,C048,2,45000,34000,0
+2026-03-30,SYN-88-1,Nova Phone,Electronics,Hyderabad,C009,3,22000,16500,0
+2026-03-30,SYN-88-2,Nova Phone,Electronics,Warangal,C045,3,22000,16500,0
+2026-03-30,SYN-88-3,Nova Phone,Electronics,Warangal,C079,3,22000,16500,0
+2026-03-30,SYN-88-4,Nova Phone,Electronics,Hyderabad,C115,1,22000,16500,0
+2026-03-30,SYN-88-5,Atlas Laptop,Electronics,Warangal,C045,2,45000,34000,0
+2026-03-30,SYN-88-6,Nova Phone,Electronics,Hyderabad,C036,3,22000,16500,0
+2026-03-30,SYN-88-7,Pulse Headset,Accessories,Hyderabad,C109,3,2900,1400,0
+2026-03-31,SYN-89-0,Nova Phone,Electronics,Hyderabad,C096,2,22000,16500,0
+2026-03-31,SYN-89-1,Atlas Laptop,Electronics,Hyderabad,C064,2,45000,34000,0
+2026-03-31,SYN-89-2,Forma Chair,Home and office,Hyderabad,C068,1,12500,7500,0
+2026-03-31,SYN-89-3,Pulse Headset,Accessories,Hyderabad,C050,3,2900,1400,0
+2026-03-31,SYN-89-4,Nova Phone,Electronics,Warangal,C099,1,22000,16500,1
+2026-03-31,SYN-89-5,Atlas Laptop,Electronics,Hyderabad,C034,1,45000,34000,1
+2026-03-31,SYN-89-6,Atlas Laptop,Electronics,Warangal,C065,2,45000,34000,0
+2026-03-31,SYN-89-7,Forma Chair,Home and office,Warangal,C090,2,12500,7500,0
+2026-03-31,SYN-89-8,Nova Phone,Electronics,Warangal,C011,2,22000,16500,0
+2026-04-01,SYN-90-0,Nova Phone,Electronics,Hyderabad,C069,2,22000,16500,0
+2026-04-01,SYN-90-1,Atlas Laptop,Electronics,Warangal,C090,2,45000,34000,0
+2026-04-01,SYN-90-2,Nova Phone,Electronics,Hyderabad,C032,1,22000,16500,0
+2026-04-01,SYN-90-3,Atlas Laptop,Electronics,Warangal,C079,3,45000,34000,0
+2026-04-01,SYN-90-4,Nova Phone,Electronics,Hyderabad,C002,3,22000,16500,0
+2026-04-01,SYN-90-5,Atlas Laptop,Electronics,Hyderabad,C064,2,45000,34000,0
+2026-04-01,SYN-90-6,Pulse Headset,Accessories,Hyderabad,C048,1,2900,1400,0
+2026-04-01,SYN-90-7,Pulse Headset,Accessories,Hyderabad,C099,1,2900,1400,0
+2026-04-01,SYN-90-8,Forma Chair,Home and office,Warangal,C068,1,12500,7500,0
+2026-04-01,SYN-90-9,Atlas Laptop,Electronics,Warangal,C059,3,45000,34000,0
+2026-04-02,SYN-91-0,Forma Chair,Home and office,Hyderabad,C048,1,12500,7500,0
+2026-04-02,SYN-91-1,Atlas Laptop,Electronics,Hyderabad,C030,3,45000,34000,0
+2026-04-02,SYN-91-2,Atlas Laptop,Electronics,Hyderabad,C032,1,45000,34000,0
+2026-04-02,SYN-91-3,Forma Chair,Home and office,Hyderabad,C023,1,12500,7500,0
+2026-04-03,SYN-92-0,Forma Chair,Home and office,Hyderabad,C042,1,12500,7500,0
+2026-04-03,SYN-92-1,Pulse Headset,Accessories,Warangal,C106,1,2900,1400,0
+2026-04-03,SYN-92-2,Atlas Laptop,Electronics,Hyderabad,C023,1,45000,34000,0
+2026-04-03,SYN-92-3,Atlas Laptop,Electronics,Warangal,C009,2,45000,34000,0
+2026-04-03,SYN-92-4,Pulse Headset,Accessories,Warangal,C012,3,2900,1400,0
+2026-04-04,SYN-93-0,Pulse Headset,Accessories,Hyderabad,C038,3,2900,1400,0
+2026-04-04,SYN-93-1,Nova Phone,Electronics,Warangal,C048,3,22000,16500,0
+2026-04-04,SYN-93-2,Nova Phone,Electronics,Hyderabad,C020,1,22000,16500,0
+2026-04-04,SYN-93-3,Atlas Laptop,Electronics,Hyderabad,C070,2,45000,34000,0
+2026-04-04,SYN-93-4,Atlas Laptop,Electronics,Warangal,C001,3,45000,34000,0
+2026-04-04,SYN-93-5,Pulse Headset,Accessories,Hyderabad,C027,3,2900,1400,0
+2026-04-05,SYN-94-0,Forma Chair,Home and office,Warangal,C008,1,12500,7500,0
+2026-04-05,SYN-94-1,Atlas Laptop,Electronics,Hyderabad,C118,1,45000,34000,0
+2026-04-05,SYN-94-2,Forma Chair,Home and office,Warangal,C059,3,12500,7500,0
+2026-04-05,SYN-94-3,Atlas Laptop,Electronics,Hyderabad,C082,2,45000,34000,0
+2026-04-05,SYN-94-4,Atlas Laptop,Electronics,Warangal,C085,1,45000,34000,0
+2026-04-05,SYN-94-5,Pulse Headset,Accessories,Warangal,C119,2,2900,1400,0
+2026-04-05,SYN-94-6,Pulse Headset,Accessories,Warangal,C058,2,2900,1400,0
+2026-04-06,SYN-95-0,Nova Phone,Electronics,Hyderabad,C100,3,22000,16500,0
+2026-04-06,SYN-95-1,Atlas Laptop,Electronics,Hyderabad,C058,2,45000,34000,0
+2026-04-06,SYN-95-2,Atlas Laptop,Electronics,Warangal,C099,1,45000,34000,0
+2026-04-06,SYN-95-3,Forma Chair,Home and office,Warangal,C110,1,12500,7500,0
+2026-04-06,SYN-95-4,Pulse Headset,Accessories,Hyderabad,C028,2,2900,1400,0
+2026-04-06,SYN-95-5,Nova Phone,Electronics,Warangal,C051,3,22000,16500,0
+2026-04-06,SYN-95-6,Pulse Headset,Accessories,Warangal,C105,1,2900,1400,1
+2026-04-06,SYN-95-7,Forma Chair,Home and office,Warangal,C072,3,12500,7500,0
+2026-04-07,SYN-96-0,Atlas Laptop,Electronics,Warangal,C014,1,45000,34000,0
+2026-04-07,SYN-96-1,Atlas Laptop,Electronics,Hyderabad,C017,1,45000,34000,0
+2026-04-07,SYN-96-2,Pulse Headset,Accessories,Hyderabad,C075,3,2900,1400,0
+2026-04-07,SYN-96-3,Atlas Laptop,Electronics,Hyderabad,C009,1,45000,34000,0
+2026-04-07,SYN-96-4,Forma Chair,Home and office,Hyderabad,C012,2,12500,7500,0
+2026-04-07,SYN-96-5,Forma Chair,Home and office,Hyderabad,C022,3,12500,7500,0
+2026-04-07,SYN-96-6,Forma Chair,Home and office,Warangal,C004,2,12500,7500,0
+2026-04-07,SYN-96-7,Nova Phone,Electronics,Warangal,C028,1,22000,16500,0
+2026-04-07,SYN-96-8,Forma Chair,Home and office,Hyderabad,C005,3,12500,7500,0
+2026-04-08,SYN-97-0,Nova Phone,Electronics,Warangal,C064,2,22000,16500,0
+2026-04-08,SYN-97-1,Forma Chair,Home and office,Hyderabad,C012,2,12500,7500,0
+2026-04-08,SYN-97-2,Forma Chair,Home and office,Hyderabad,C083,3,12500,7500,0
+2026-04-08,SYN-97-3,Atlas Laptop,Electronics,Warangal,C101,3,45000,34000,0
+2026-04-08,SYN-97-4,Forma Chair,Home and office,Warangal,C117,3,12500,7500,0
+2026-04-08,SYN-97-5,Forma Chair,Home and office,Warangal,C024,1,12500,7500,0
+2026-04-08,SYN-97-6,Nova Phone,Electronics,Hyderabad,C115,2,22000,16500,0
+2026-04-08,SYN-97-7,Forma Chair,Home and office,Warangal,C099,3,12500,7500,0
+2026-04-08,SYN-97-8,Nova Phone,Electronics,Hyderabad,C032,3,22000,16500,0
+2026-04-08,SYN-97-9,Atlas Laptop,Electronics,Hyderabad,C074,2,45000,34000,0
+2026-04-09,SYN-98-0,Nova Phone,Electronics,Hyderabad,C031,3,22000,16500,0
+2026-04-09,SYN-98-1,Pulse Headset,Accessories,Hyderabad,C091,3,2900,1400,0
+2026-04-09,SYN-98-2,Nova Phone,Electronics,Hyderabad,C108,2,22000,16500,0
+2026-04-09,SYN-98-3,Nova Phone,Electronics,Warangal,C005,1,22000,16500,0
+2026-04-10,SYN-99-0,Nova Phone,Electronics,Hyderabad,C068,2,22000,16500,1
+2026-04-10,SYN-99-1,Nova Phone,Electronics,Hyderabad,C044,3,22000,16500,0
+2026-04-10,SYN-99-2,Pulse Headset,Accessories,Hyderabad,C003,1,2900,1400,0
+2026-04-10,SYN-99-3,Nova Phone,Electronics,Hyderabad,C109,3,22000,16500,0
+2026-04-10,SYN-99-4,Atlas Laptop,Electronics,Warangal,C091,3,45000,34000,0
+2026-04-11,SYN-100-0,Atlas Laptop,Electronics,Warangal,C039,2,45000,34000,0
+2026-04-11,SYN-100-1,Nova Phone,Electronics,Warangal,C102,3,22000,16500,0
+2026-04-11,SYN-100-2,Pulse Headset,Accessories,Hyderabad,C091,3,2900,1400,0
+2026-04-11,SYN-100-3,Pulse Headset,Accessories,Hyderabad,C086,3,2900,1400,0
+2026-04-11,SYN-100-4,Forma Chair,Home and office,Warangal,C094,3,12500,7500,0
+2026-04-11,SYN-100-5,Nova Phone,Electronics,Hyderabad,C090,3,22000,16500,0
+2026-04-12,SYN-101-0,Atlas Laptop,Electronics,Hyderabad,C078,2,45000,34000,0
+2026-04-12,SYN-101-1,Nova Phone,Electronics,Hyderabad,C064,1,22000,16500,0
+2026-04-12,SYN-101-2,Atlas Laptop,Electronics,Hyderabad,C045,2,45000,34000,0
+2026-04-12,SYN-101-3,Atlas Laptop,Electronics,Warangal,C058,1,45000,34000,0
+2026-04-12,SYN-101-4,Nova Phone,Electronics,Hyderabad,C045,2,22000,16500,0
+2026-04-12,SYN-101-5,Atlas Laptop,Electronics,Hyderabad,C050,2,45000,34000,0
+2026-04-12,SYN-101-6,Nova Phone,Electronics,Warangal,C064,2,22000,16500,0
+2026-04-13,SYN-102-0,Forma Chair,Home and office,Hyderabad,C107,2,12500,7500,0
+2026-04-13,SYN-102-1,Nova Phone,Electronics,Hyderabad,C058,1,22000,16500,0
+2026-04-13,SYN-102-2,Atlas Laptop,Electronics,Warangal,C003,2,45000,34000,0
+2026-04-13,SYN-102-3,Atlas Laptop,Electronics,Hyderabad,C044,1,45000,34000,0
+2026-04-13,SYN-102-4,Nova Phone,Electronics,Hyderabad,C071,1,22000,16500,0
+2026-04-13,SYN-102-5,Forma Chair,Home and office,Hyderabad,C056,3,12500,7500,0
+2026-04-13,SYN-102-6,Forma Chair,Home and office,Hyderabad,C007,1,12500,7500,0
+2026-04-13,SYN-102-7,Nova Phone,Electronics,Warangal,C090,3,22000,16500,0
+2026-04-14,SYN-103-0,Pulse Headset,Accessories,Warangal,C039,1,2900,1400,0
+2026-04-14,SYN-103-1,Forma Chair,Home and office,Warangal,C020,1,12500,7500,0
+2026-04-14,SYN-103-2,Forma Chair,Home and office,Hyderabad,C038,3,12500,7500,0
+2026-04-14,SYN-103-3,Forma Chair,Home and office,Hyderabad,C013,1,12500,7500,0
+2026-04-14,SYN-103-4,Pulse Headset,Accessories,Hyderabad,C061,1,2900,1400,0
+2026-04-14,SYN-103-5,Forma Chair,Home and office,Warangal,C063,3,12500,7500,0
+2026-04-14,SYN-103-6,Forma Chair,Home and office,Hyderabad,C048,2,12500,7500,0
+2026-04-14,SYN-103-7,Forma Chair,Home and office,Hyderabad,C034,2,12500,7500,0
+2026-04-14,SYN-103-8,Nova Phone,Electronics,Warangal,C073,1,22000,16500,0
+2026-04-15,SYN-104-0,Atlas Laptop,Electronics,Hyderabad,C086,2,45000,34000,0
+2026-04-15,SYN-104-1,Forma Chair,Home and office,Hyderabad,C071,1,12500,7500,0
+2026-04-15,SYN-104-2,Forma Chair,Home and office,Warangal,C074,1,12500,7500,0
+2026-04-15,SYN-104-3,Atlas Laptop,Electronics,Warangal,C116,3,45000,34000,1
+2026-04-15,SYN-104-4,Nova Phone,Electronics,Hyderabad,C097,2,22000,16500,0
+2026-04-15,SYN-104-5,Nova Phone,Electronics,Hyderabad,C104,1,22000,16500,0
+2026-04-15,SYN-104-6,Forma Chair,Home and office,Hyderabad,C088,2,12500,7500,0
+2026-04-15,SYN-104-7,Nova Phone,Electronics,Warangal,C041,3,22000,16500,0
+2026-04-15,SYN-104-8,Atlas Laptop,Electronics,Hyderabad,C050,3,45000,34000,0
+2026-04-15,SYN-104-9,Pulse Headset,Accessories,Warangal,C067,2,2900,1400,0
+2026-04-16,SYN-105-0,Atlas Laptop,Electronics,Warangal,C015,2,45000,34000,0
+2026-04-16,SYN-105-1,Atlas Laptop,Electronics,Hyderabad,C073,1,45000,34000,0
+2026-04-16,SYN-105-2,Pulse Headset,Accessories,Warangal,C034,2,2900,1400,0
+2026-04-16,SYN-105-3,Forma Chair,Home and office,Hyderabad,C023,2,12500,7500,0
+2026-04-17,SYN-106-0,Forma Chair,Home and office,Hyderabad,C051,2,12500,7500,0
+2026-04-17,SYN-106-1,Atlas Laptop,Electronics,Warangal,C118,2,45000,34000,0
+2026-04-17,SYN-106-2,Atlas Laptop,Electronics,Warangal,C105,2,45000,34000,0
+2026-04-17,SYN-106-3,Forma Chair,Home and office,Hyderabad,C112,1,12500,7500,0
+2026-04-17,SYN-106-4,Forma Chair,Home and office,Warangal,C035,3,12500,7500,0
+2026-04-18,SYN-107-0,Atlas Laptop,Electronics,Hyderabad,C057,1,45000,34000,0
+2026-04-18,SYN-107-1,Forma Chair,Home and office,Warangal,C098,3,12500,7500,0
+2026-04-18,SYN-107-2,Atlas Laptop,Electronics,Hyderabad,C009,2,45000,34000,0
+2026-04-18,SYN-107-3,Forma Chair,Home and office,Hyderabad,C100,3,12500,7500,0
+2026-04-18,SYN-107-4,Atlas Laptop,Electronics,Hyderabad,C025,1,45000,34000,0
+2026-04-18,SYN-107-5,Nova Phone,Electronics,Hyderabad,C059,1,22000,16500,0
+2026-04-19,SYN-108-0,Nova Phone,Electronics,Warangal,C048,2,22000,16500,0
+2026-04-19,SYN-108-1,Atlas Laptop,Electronics,Hyderabad,C031,2,45000,34000,0
+2026-04-19,SYN-108-2,Forma Chair,Home and office,Hyderabad,C112,2,12500,7500,0
+2026-04-19,SYN-108-3,Pulse Headset,Accessories,Warangal,C021,2,2900,1400,0
+2026-04-19,SYN-108-4,Atlas Laptop,Electronics,Warangal,C004,2,45000,34000,0
+2026-04-19,SYN-108-5,Nova Phone,Electronics,Hyderabad,C083,1,22000,16500,0
+2026-04-19,SYN-108-6,Pulse Headset,Accessories,Warangal,C066,1,2900,1400,0
+2026-04-20,SYN-109-0,Atlas Laptop,Electronics,Warangal,C117,1,45000,34000,0
+2026-04-20,SYN-109-1,Atlas Laptop,Electronics,Hyderabad,C033,3,45000,34000,0
+2026-04-20,SYN-109-2,Pulse Headset,Accessories,Warangal,C055,2,2900,1400,0
+2026-04-20,SYN-109-3,Forma Chair,Home and office,Warangal,C028,2,12500,7500,0
+2026-04-20,SYN-109-4,Forma Chair,Home and office,Hyderabad,C001,3,12500,7500,0
+2026-04-20,SYN-109-5,Pulse Headset,Accessories,Warangal,C039,3,2900,1400,0
+2026-04-20,SYN-109-6,Atlas Laptop,Electronics,Warangal,C036,3,45000,34000,0
+2026-04-20,SYN-109-7,Pulse Headset,Accessories,Warangal,C084,3,2900,1400,0
+2026-04-21,SYN-110-0,Pulse Headset,Accessories,Hyderabad,C020,3,2900,1400,0
+2026-04-21,SYN-110-1,Atlas Laptop,Electronics,Warangal,C085,2,45000,34000,0
+2026-04-21,SYN-110-2,Atlas Laptop,Electronics,Warangal,C038,2,45000,34000,0
+2026-04-21,SYN-110-3,Forma Chair,Home and office,Warangal,C095,1,12500,7500,0
+2026-04-21,SYN-110-4,Nova Phone,Electronics,Warangal,C093,3,22000,16500,0
+2026-04-21,SYN-110-5,Forma Chair,Home and office,Warangal,C065,2,12500,7500,0
+2026-04-21,SYN-110-6,Nova Phone,Electronics,Warangal,C013,2,22000,16500,0
+2026-04-21,SYN-110-7,Pulse Headset,Accessories,Hyderabad,C088,2,2900,1400,0
+2026-04-21,SYN-110-8,Nova Phone,Electronics,Warangal,C029,3,22000,16500,0
+2026-04-22,SYN-111-0,Forma Chair,Home and office,Warangal,C048,2,12500,7500,0
+2026-04-22,SYN-111-1,Forma Chair,Home and office,Hyderabad,C061,1,12500,7500,0
+2026-04-22,SYN-111-2,Atlas Laptop,Electronics,Warangal,C114,1,45000,34000,0
+2026-04-22,SYN-111-3,Forma Chair,Home and office,Warangal,C053,1,12500,7500,0
+2026-04-22,SYN-111-4,Nova Phone,Electronics,Hyderabad,C026,2,22000,16500,0
+2026-04-22,SYN-111-5,Forma Chair,Home and office,Hyderabad,C041,3,12500,7500,0
+2026-04-22,SYN-111-6,Atlas Laptop,Electronics,Warangal,C043,3,45000,34000,0
+2026-04-22,SYN-111-7,Pulse Headset,Accessories,Hyderabad,C001,2,2900,1400,0
+2026-04-22,SYN-111-8,Nova Phone,Electronics,Hyderabad,C063,1,22000,16500,0
+2026-04-22,SYN-111-9,Forma Chair,Home and office,Warangal,C052,2,12500,7500,0
+2026-04-23,SYN-112-0,Forma Chair,Home and office,Hyderabad,C005,3,12500,7500,0
+2026-04-23,SYN-112-1,Pulse Headset,Accessories,Hyderabad,C115,2,2900,1400,0
+2026-04-23,SYN-112-2,Nova Phone,Electronics,Hyderabad,C087,1,22000,16500,0
+2026-04-23,SYN-112-3,Nova Phone,Electronics,Hyderabad,C089,2,22000,16500,0
+2026-04-24,SYN-113-0,Atlas Laptop,Electronics,Warangal,C065,3,45000,34000,0
+2026-04-24,SYN-113-1,Atlas Laptop,Electronics,Hyderabad,C039,2,45000,34000,0
+2026-04-24,SYN-113-2,Pulse Headset,Accessories,Warangal,C114,3,2900,1400,0
+2026-04-24,SYN-113-3,Pulse Headset,Accessories,Warangal,C046,1,2900,1400,0
+2026-04-24,SYN-113-4,Forma Chair,Home and office,Hyderabad,C030,1,12500,7500,0
+2026-04-25,SYN-114-0,Nova Phone,Electronics,Hyderabad,C094,1,22000,16500,0
+2026-04-25,SYN-114-1,Nova Phone,Electronics,Hyderabad,C047,3,22000,16500,0
+2026-04-25,SYN-114-2,Atlas Laptop,Electronics,Warangal,C113,3,45000,34000,0
+2026-04-25,SYN-114-3,Atlas Laptop,Electronics,Hyderabad,C085,1,45000,34000,0
+2026-04-25,SYN-114-4,Atlas Laptop,Electronics,Hyderabad,C089,1,45000,34000,0
+2026-04-25,SYN-114-5,Forma Chair,Home and office,Hyderabad,C071,2,12500,7500,0
+2026-04-26,SYN-115-0,Nova Phone,Electronics,Hyderabad,C089,3,22000,16500,0
+2026-04-26,SYN-115-1,Pulse Headset,Accessories,Warangal,C085,1,2900,1400,0
+2026-04-26,SYN-115-2,Pulse Headset,Accessories,Hyderabad,C054,1,2900,1400,0
+2026-04-26,SYN-115-3,Atlas Laptop,Electronics,Warangal,C015,1,45000,34000,0
+2026-04-26,SYN-115-4,Nova Phone,Electronics,Warangal,C107,3,22000,16500,0
+2026-04-26,SYN-115-5,Pulse Headset,Accessories,Warangal,C038,1,2900,1400,1
+2026-04-26,SYN-115-6,Forma Chair,Home and office,Hyderabad,C089,2,12500,7500,0
+2026-04-27,SYN-116-0,Atlas Laptop,Electronics,Hyderabad,C086,1,45000,34000,0
+2026-04-27,SYN-116-1,Forma Chair,Home and office,Hyderabad,C012,3,12500,7500,0
+2026-04-27,SYN-116-2,Atlas Laptop,Electronics,Warangal,C083,1,45000,34000,0
+2026-04-27,SYN-116-3,Pulse Headset,Accessories,Warangal,C060,1,2900,1400,0
+2026-04-27,SYN-116-4,Nova Phone,Electronics,Hyderabad,C110,2,22000,16500,0
+2026-04-27,SYN-116-5,Pulse Headset,Accessories,Warangal,C095,1,2900,1400,0
+2026-04-27,SYN-116-6,Atlas Laptop,Electronics,Hyderabad,C110,1,45000,34000,0
+2026-04-27,SYN-116-7,Nova Phone,Electronics,Warangal,C046,2,22000,16500,0
+2026-04-28,SYN-117-0,Pulse Headset,Accessories,Hyderabad,C048,2,2900,1400,0
+2026-04-28,SYN-117-1,Forma Chair,Home and office,Warangal,C059,2,12500,7500,0
+2026-04-28,SYN-117-2,Forma Chair,Home and office,Warangal,C084,1,12500,7500,0
+2026-04-28,SYN-117-3,Atlas Laptop,Electronics,Hyderabad,C014,2,45000,34000,0
+2026-04-28,SYN-117-4,Forma Chair,Home and office,Warangal,C024,3,12500,7500,0
+2026-04-28,SYN-117-5,Pulse Headset,Accessories,Hyderabad,C111,3,2900,1400,0
+2026-04-28,SYN-117-6,Nova Phone,Electronics,Warangal,C118,2,22000,16500,0
+2026-04-28,SYN-117-7,Forma Chair,Home and office,Warangal,C006,1,12500,7500,0
+2026-04-28,SYN-117-8,Pulse Headset,Accessories,Hyderabad,C091,3,2900,1400,0
+2026-04-29,SYN-118-0,Nova Phone,Electronics,Warangal,C067,3,22000,16500,0
+2026-04-29,SYN-118-1,Atlas Laptop,Electronics,Warangal,C085,3,45000,34000,0
+2026-04-29,SYN-118-2,Pulse Headset,Accessories,Warangal,C020,3,2900,1400,0
+2026-04-29,SYN-118-3,Atlas Laptop,Electronics,Hyderabad,C083,1,45000,34000,0
+2026-04-29,SYN-118-4,Forma Chair,Home and office,Warangal,C112,1,12500,7500,0
+2026-04-29,SYN-118-5,Forma Chair,Home and office,Warangal,C031,2,12500,7500,0
+2026-04-29,SYN-118-6,Atlas Laptop,Electronics,Hyderabad,C071,3,45000,34000,0
+2026-04-29,SYN-118-7,Nova Phone,Electronics,Hyderabad,C059,2,22000,16500,0
+2026-04-29,SYN-118-8,Forma Chair,Home and office,Hyderabad,C110,2,12500,7500,0
+2026-04-29,SYN-118-9,Atlas Laptop,Electronics,Warangal,C096,3,45000,34000,1
+2026-04-30,SYN-119-0,Forma Chair,Home and office,Warangal,C005,3,12500,7500,0
+2026-04-30,SYN-119-1,Atlas Laptop,Electronics,Warangal,C114,3,45000,34000,0
+2026-04-30,SYN-119-2,Forma Chair,Home and office,Warangal,C047,1,12500,7500,0
+2026-04-30,SYN-119-3,Forma Chair,Home and office,Warangal,C072,3,12500,7500,0
+2026-05-01,SYN-120-0,Pulse Headset,Accessories,Warangal,C015,1,2900,1400,0
+2026-05-01,SYN-120-1,Nova Phone,Electronics,Hyderabad,C044,2,22000,16500,0
+2026-05-01,SYN-120-2,Pulse Headset,Accessories,Warangal,C090,1,2900,1400,0
+2026-05-01,SYN-120-3,Nova Phone,Electronics,Warangal,C018,3,22000,16500,0
+2026-05-01,SYN-120-4,Forma Chair,Home and office,Hyderabad,C033,3,12500,7500,0
+2026-05-02,SYN-121-0,Atlas Laptop,Electronics,Warangal,C028,2,45000,34000,0
+2026-05-02,SYN-121-1,Nova Phone,Electronics,Warangal,C014,2,22000,16500,0
+2026-05-02,SYN-121-2,Atlas Laptop,Electronics,Warangal,C059,3,45000,34000,0
+2026-05-02,SYN-121-3,Nova Phone,Electronics,Warangal,C001,3,22000,16500,0
+2026-05-02,SYN-121-4,Forma Chair,Home and office,Warangal,C119,3,12500,7500,0
+2026-05-02,SYN-121-5,Nova Phone,Electronics,Hyderabad,C094,1,22000,16500,0
+2026-05-03,SYN-122-0,Pulse Headset,Accessories,Warangal,C054,3,2900,1400,0
+2026-05-03,SYN-122-1,Nova Phone,Electronics,Warangal,C051,2,22000,16500,0
+2026-05-03,SYN-122-2,Forma Chair,Home and office,Hyderabad,C018,2,12500,7500,0
+2026-05-03,SYN-122-3,Pulse Headset,Accessories,Warangal,C092,3,2900,1400,0
+2026-05-03,SYN-122-4,Nova Phone,Electronics,Hyderabad,C027,3,22000,16500,0
+2026-05-03,SYN-122-5,Pulse Headset,Accessories,Hyderabad,C091,3,2900,1400,0
+2026-05-03,SYN-122-6,Nova Phone,Electronics,Warangal,C091,1,22000,16500,0
+2026-05-04,SYN-123-0,Forma Chair,Home and office,Warangal,C087,3,12500,7500,0
+2026-05-04,SYN-123-1,Pulse Headset,Accessories,Warangal,C104,1,2900,1400,0
+2026-05-04,SYN-123-2,Atlas Laptop,Electronics,Warangal,C019,1,45000,34000,0
+2026-05-04,SYN-123-3,Nova Phone,Electronics,Warangal,C097,1,22000,16500,0
+2026-05-04,SYN-123-4,Pulse Headset,Accessories,Hyderabad,C108,1,2900,1400,0
+2026-05-04,SYN-123-5,Pulse Headset,Accessories,Hyderabad,C097,3,2900,1400,1
+2026-05-04,SYN-123-6,Forma Chair,Home and office,Hyderabad,C079,3,12500,7500,0
+2026-05-04,SYN-123-7,Nova Phone,Electronics,Warangal,C031,3,22000,16500,0
+2026-05-05,SYN-124-0,Pulse Headset,Accessories,Hyderabad,C119,2,2900,1400,0
+2026-05-05,SYN-124-1,Pulse Headset,Accessories,Hyderabad,C002,3,2900,1400,0
+2026-05-05,SYN-124-2,Forma Chair,Home and office,Hyderabad,C117,3,12500,7500,0
+2026-05-05,SYN-124-3,Pulse Headset,Accessories,Hyderabad,C100,3,2900,1400,0
+2026-05-05,SYN-124-4,Pulse Headset,Accessories,Warangal,C023,3,2900,1400,0
+2026-05-05,SYN-124-5,Nova Phone,Electronics,Hyderabad,C049,1,22000,16500,0
+2026-05-05,SYN-124-6,Pulse Headset,Accessories,Hyderabad,C021,3,2900,1400,0
+2026-05-05,SYN-124-7,Atlas Laptop,Electronics,Warangal,C060,3,45000,34000,0
+2026-05-05,SYN-124-8,Atlas Laptop,Electronics,Hyderabad,C119,2,45000,34000,0
+2026-05-06,SYN-125-0,Pulse Headset,Accessories,Warangal,C102,3,2900,1400,0
+2026-05-06,SYN-125-1,Atlas Laptop,Electronics,Warangal,C068,1,45000,34000,0
+2026-05-06,SYN-125-2,Atlas Laptop,Electronics,Hyderabad,C054,3,45000,34000,0
+2026-05-06,SYN-125-3,Atlas Laptop,Electronics,Warangal,C029,1,45000,34000,0
+2026-05-06,SYN-125-4,Pulse Headset,Accessories,Warangal,C038,1,2900,1400,0
+2026-05-06,SYN-125-5,Forma Chair,Home and office,Hyderabad,C015,3,12500,7500,0
+2026-05-06,SYN-125-6,Nova Phone,Electronics,Hyderabad,C006,3,22000,16500,0
+2026-05-06,SYN-125-7,Forma Chair,Home and office,Hyderabad,C050,2,12500,7500,0
+2026-05-06,SYN-125-8,Pulse Headset,Accessories,Hyderabad,C117,3,2900,1400,0
+2026-05-06,SYN-125-9,Pulse Headset,Accessories,Warangal,C063,1,2900,1400,0
+2026-05-07,SYN-126-0,Nova Phone,Electronics,Warangal,C066,1,22000,16500,0
+2026-05-07,SYN-126-1,Nova Phone,Electronics,Hyderabad,C081,1,22000,16500,0
+2026-05-07,SYN-126-2,Nova Phone,Electronics,Warangal,C107,1,22000,16500,0
+2026-05-07,SYN-126-3,Forma Chair,Home and office,Hyderabad,C096,3,12500,7500,0
+2026-05-08,SYN-127-0,Forma Chair,Home and office,Warangal,C005,1,12500,7500,0
+2026-05-08,SYN-127-1,Nova Phone,Electronics,Warangal,C072,1,22000,16500,0
+2026-05-08,SYN-127-2,Nova Phone,Electronics,Warangal,C053,2,22000,16500,0
+2026-05-08,SYN-127-3,Forma Chair,Home and office,Warangal,C041,1,12500,7500,0
+2026-05-08,SYN-127-4,Atlas Laptop,Electronics,Hyderabad,C083,3,45000,34000,0
+2026-05-09,SYN-128-0,Atlas Laptop,Electronics,Hyderabad,C046,3,45000,34000,0
+2026-05-09,SYN-128-1,Pulse Headset,Accessories,Hyderabad,C037,2,2900,1400,0
+2026-05-09,SYN-128-2,Atlas Laptop,Electronics,Warangal,C021,3,45000,34000,0
+2026-05-09,SYN-128-3,Forma Chair,Home and office,Warangal,C082,1,12500,7500,0
+2026-05-09,SYN-128-4,Pulse Headset,Accessories,Hyderabad,C071,3,2900,1400,0
+2026-05-09,SYN-128-5,Atlas Laptop,Electronics,Hyderabad,C074,3,45000,34000,0
+2026-05-10,SYN-129-0,Atlas Laptop,Electronics,Warangal,C027,3,45000,34000,0
+2026-05-10,SYN-129-1,Pulse Headset,Accessories,Hyderabad,C053,3,2900,1400,0
+2026-05-10,SYN-129-2,Nova Phone,Electronics,Hyderabad,C024,1,22000,16500,0
+2026-05-10,SYN-129-3,Pulse Headset,Accessories,Hyderabad,C015,1,2900,1400,0
+2026-05-10,SYN-129-4,Atlas Laptop,Electronics,Warangal,C083,3,45000,34000,0
+2026-05-10,SYN-129-5,Atlas Laptop,Electronics,Warangal,C013,1,45000,34000,0
+2026-05-10,SYN-129-6,Forma Chair,Home and office,Warangal,C046,1,12500,7500,0
+2026-05-11,SYN-130-0,Nova Phone,Electronics,Hyderabad,C037,3,22000,16500,0
+2026-05-11,SYN-130-1,Nova Phone,Electronics,Warangal,C063,2,22000,16500,0
+2026-05-11,SYN-130-2,Pulse Headset,Accessories,Hyderabad,C073,3,2900,1400,0
+2026-05-11,SYN-130-3,Pulse Headset,Accessories,Warangal,C022,1,2900,1400,0
+2026-05-11,SYN-130-4,Nova Phone,Electronics,Warangal,C036,2,22000,16500,0
+2026-05-11,SYN-130-5,Pulse Headset,Accessories,Warangal,C060,2,2900,1400,0
+2026-05-11,SYN-130-6,Pulse Headset,Accessories,Warangal,C071,1,2900,1400,0
+2026-05-11,SYN-130-7,Atlas Laptop,Electronics,Warangal,C110,1,45000,34000,0
+2026-05-12,SYN-131-0,Nova Phone,Electronics,Warangal,C094,3,22000,16500,0
+2026-05-12,SYN-131-1,Atlas Laptop,Electronics,Hyderabad,C109,3,45000,34000,0
+2026-05-12,SYN-131-2,Forma Chair,Home and office,Hyderabad,C117,1,12500,7500,0
+2026-05-12,SYN-131-3,Forma Chair,Home and office,Hyderabad,C047,2,12500,7500,0
+2026-05-12,SYN-131-4,Pulse Headset,Accessories,Hyderabad,C060,3,2900,1400,0
+2026-05-12,SYN-131-5,Forma Chair,Home and office,Warangal,C065,1,12500,7500,0
+2026-05-12,SYN-131-6,Nova Phone,Electronics,Hyderabad,C058,1,22000,16500,0
+2026-05-12,SYN-131-7,Nova Phone,Electronics,Warangal,C046,1,22000,16500,0
+2026-05-12,SYN-131-8,Forma Chair,Home and office,Hyderabad,C009,2,12500,7500,0
+2026-05-13,SYN-132-0,Atlas Laptop,Electronics,Hyderabad,C067,2,45000,34000,0
+2026-05-13,SYN-132-1,Forma Chair,Home and office,Hyderabad,C006,3,12500,7500,0
+2026-05-13,SYN-132-2,Pulse Headset,Accessories,Warangal,C075,3,2900,1400,0
+2026-05-13,SYN-132-3,Forma Chair,Home and office,Warangal,C047,3,12500,7500,0
+2026-05-13,SYN-132-4,Atlas Laptop,Electronics,Warangal,C049,1,45000,34000,0
+2026-05-13,SYN-132-5,Pulse Headset,Accessories,Warangal,C063,2,2900,1400,0
+2026-05-13,SYN-132-6,Atlas Laptop,Electronics,Hyderabad,C057,1,45000,34000,0
+2026-05-13,SYN-132-7,Pulse Headset,Accessories,Hyderabad,C020,1,2900,1400,0
+2026-05-13,SYN-132-8,Atlas Laptop,Electronics,Hyderabad,C054,2,45000,34000,0
+2026-05-13,SYN-132-9,Forma Chair,Home and office,Warangal,C062,1,12500,7500,0
+2026-05-14,SYN-133-0,Forma Chair,Home and office,Hyderabad,C032,1,12500,7500,0
+2026-05-14,SYN-133-1,Nova Phone,Electronics,Hyderabad,C081,3,22000,16500,1
+2026-05-14,SYN-133-2,Nova Phone,Electronics,Hyderabad,C022,2,22000,16500,0
+2026-05-14,SYN-133-3,Forma Chair,Home and office,Hyderabad,C113,3,12500,7500,0
+2026-05-15,SYN-134-0,Pulse Headset,Accessories,Hyderabad,C028,2,2900,1400,0
+2026-05-15,SYN-134-1,Forma Chair,Home and office,Warangal,C022,1,12500,7500,0
+2026-05-15,SYN-134-2,Nova Phone,Electronics,Hyderabad,C080,3,22000,16500,0
+2026-05-15,SYN-134-3,Nova Phone,Electronics,Warangal,C119,2,22000,16500,0
+2026-05-15,SYN-134-4,Atlas Laptop,Electronics,Hyderabad,C049,2,45000,34000,0
+2026-05-16,SYN-135-0,Atlas Laptop,Electronics,Hyderabad,C067,3,45000,34000,0
+2026-05-16,SYN-135-1,Nova Phone,Electronics,Hyderabad,C023,2,22000,16500,0
+2026-05-16,SYN-135-2,Atlas Laptop,Electronics,Hyderabad,C012,2,45000,34000,0
+2026-05-16,SYN-135-3,Atlas Laptop,Electronics,Warangal,C067,2,45000,34000,0
+2026-05-16,SYN-135-4,Atlas Laptop,Electronics,Warangal,C030,2,45000,34000,0
+2026-05-16,SYN-135-5,Forma Chair,Home and office,Warangal,C076,3,12500,7500,0
+2026-05-17,SYN-136-0,Atlas Laptop,Electronics,Warangal,C018,2,45000,34000,0
+2026-05-17,SYN-136-1,Nova Phone,Electronics,Hyderabad,C037,3,22000,16500,0
+2026-05-17,SYN-136-2,Forma Chair,Home and office,Warangal,C025,1,12500,7500,0
+2026-05-17,SYN-136-3,Atlas Laptop,Electronics,Hyderabad,C067,1,45000,34000,0
+2026-05-17,SYN-136-4,Nova Phone,Electronics,Warangal,C053,2,22000,16500,0
+2026-05-17,SYN-136-5,Forma Chair,Home and office,Warangal,C034,3,12500,7500,0
+2026-05-17,SYN-136-6,Pulse Headset,Accessories,Warangal,C088,2,2900,1400,0
+2026-05-18,SYN-137-0,Forma Chair,Home and office,Warangal,C023,2,12500,7500,0
+2026-05-18,SYN-137-1,Forma Chair,Home and office,Warangal,C040,3,12500,7500,0
+2026-05-18,SYN-137-2,Forma Chair,Home and office,Hyderabad,C110,3,12500,7500,0
+2026-05-18,SYN-137-3,Nova Phone,Electronics,Warangal,C101,3,22000,16500,0
+2026-05-18,SYN-137-4,Atlas Laptop,Electronics,Hyderabad,C066,2,45000,34000,0
+2026-05-18,SYN-137-5,Atlas Laptop,Electronics,Hyderabad,C050,3,45000,34000,1
+2026-05-18,SYN-137-6,Atlas Laptop,Electronics,Hyderabad,C061,3,45000,34000,0
+2026-05-18,SYN-137-7,Atlas Laptop,Electronics,Warangal,C029,2,45000,34000,0
+2026-05-19,SYN-138-0,Atlas Laptop,Electronics,Warangal,C052,3,45000,34000,0
+2026-05-19,SYN-138-1,Pulse Headset,Accessories,Hyderabad,C100,1,2900,1400,0
+2026-05-19,SYN-138-2,Forma Chair,Home and office,Hyderabad,C026,3,12500,7500,0
+2026-05-19,SYN-138-3,Pulse Headset,Accessories,Hyderabad,C005,3,2900,1400,0
+2026-05-19,SYN-138-4,Nova Phone,Electronics,Hyderabad,C087,1,22000,16500,0
+2026-05-19,SYN-138-5,Atlas Laptop,Electronics,Hyderabad,C012,2,45000,34000,0
+2026-05-19,SYN-138-6,Pulse Headset,Accessories,Warangal,C052,3,2900,1400,0
+2026-05-19,SYN-138-7,Atlas Laptop,Electronics,Hyderabad,C118,1,45000,34000,0
+2026-05-19,SYN-138-8,Pulse Headset,Accessories,Warangal,C105,2,2900,1400,0
+2026-05-20,SYN-139-0,Nova Phone,Electronics,Warangal,C052,3,22000,16500,1
+2026-05-20,SYN-139-1,Nova Phone,Electronics,Warangal,C065,1,22000,16500,0
+2026-05-20,SYN-139-2,Pulse Headset,Accessories,Warangal,C015,3,2900,1400,0
+2026-05-20,SYN-139-3,Pulse Headset,Accessories,Warangal,C049,3,2900,1400,0
+2026-05-20,SYN-139-4,Nova Phone,Electronics,Warangal,C100,2,22000,16500,0
+2026-05-20,SYN-139-5,Atlas Laptop,Electronics,Warangal,C015,2,45000,34000,0
+2026-05-20,SYN-139-6,Nova Phone,Electronics,Hyderabad,C103,2,22000,16500,0
+2026-05-20,SYN-139-7,Pulse Headset,Accessories,Hyderabad,C090,2,2900,1400,0
+2026-05-20,SYN-139-8,Atlas Laptop,Electronics,Warangal,C087,3,45000,34000,0
+2026-05-20,SYN-139-9,Atlas Laptop,Electronics,Hyderabad,C061,2,45000,34000,0
+2026-05-21,SYN-140-0,Pulse Headset,Accessories,Hyderabad,C096,3,2900,1400,0
+2026-05-21,SYN-140-1,Nova Phone,Electronics,Warangal,C095,1,22000,16500,0
+2026-05-21,SYN-140-2,Nova Phone,Electronics,Warangal,C027,1,22000,16500,0
+2026-05-21,SYN-140-3,Nova Phone,Electronics,Warangal,C020,1,22000,16500,0
+2026-05-22,SYN-141-0,Atlas Laptop,Electronics,Warangal,C079,1,45000,34000,0
+2026-05-22,SYN-141-1,Atlas Laptop,Electronics,Warangal,C048,3,45000,34000,0
+2026-05-22,SYN-141-2,Pulse Headset,Accessories,Warangal,C024,3,2900,1400,0
+2026-05-22,SYN-141-3,Nova Phone,Electronics,Hyderabad,C007,3,22000,16500,0
+2026-05-22,SYN-141-4,Forma Chair,Home and office,Hyderabad,C065,2,12500,7500,0
+2026-05-23,SYN-142-0,Nova Phone,Electronics,Warangal,C016,3,22000,16500,0
+2026-05-23,SYN-142-1,Pulse Headset,Accessories,Hyderabad,C002,3,2900,1400,0
+2026-05-23,SYN-142-2,Atlas Laptop,Electronics,Warangal,C047,3,45000,34000,0
+2026-05-23,SYN-142-3,Nova Phone,Electronics,Warangal,C031,2,22000,16500,0
+2026-05-23,SYN-142-4,Pulse Headset,Accessories,Warangal,C024,2,2900,1400,0
+2026-05-23,SYN-142-5,Forma Chair,Home and office,Warangal,C047,2,12500,7500,0
+2026-05-24,SYN-143-0,Nova Phone,Electronics,Hyderabad,C074,3,22000,16500,0
+2026-05-24,SYN-143-1,Atlas Laptop,Electronics,Warangal,C103,1,45000,34000,0
+2026-05-24,SYN-143-2,Forma Chair,Home and office,Hyderabad,C019,3,12500,7500,0
+2026-05-24,SYN-143-3,Atlas Laptop,Electronics,Hyderabad,C054,2,45000,34000,0
+2026-05-24,SYN-143-4,Pulse Headset,Accessories,Warangal,C039,2,2900,1400,0
+2026-05-24,SYN-143-5,Atlas Laptop,Electronics,Warangal,C013,3,45000,34000,0
+2026-05-24,SYN-143-6,Nova Phone,Electronics,Warangal,C061,3,22000,16500,0
+2026-05-25,SYN-144-0,Pulse Headset,Accessories,Warangal,C047,2,2900,1400,0
+2026-05-25,SYN-144-1,Pulse Headset,Accessories,Warangal,C003,2,2900,1400,0
+2026-05-25,SYN-144-2,Nova Phone,Electronics,Hyderabad,C100,2,22000,16500,0
+2026-05-25,SYN-144-3,Forma Chair,Home and office,Warangal,C114,1,12500,7500,0
+2026-05-25,SYN-144-4,Pulse Headset,Accessories,Warangal,C081,1,2900,1400,0
+2026-05-25,SYN-144-5,Pulse Headset,Accessories,Warangal,C081,3,2900,1400,0
+2026-05-25,SYN-144-6,Atlas Laptop,Electronics,Hyderabad,C021,2,45000,34000,0
+2026-05-25,SYN-144-7,Pulse Headset,Accessories,Warangal,C091,2,2900,1400,0
+2026-05-26,SYN-145-0,Forma Chair,Home and office,Warangal,C114,2,12500,7500,0
+2026-05-26,SYN-145-1,Pulse Headset,Accessories,Warangal,C053,1,2900,1400,0
+2026-05-26,SYN-145-2,Atlas Laptop,Electronics,Hyderabad,C094,1,45000,34000,0
+2026-05-26,SYN-145-3,Atlas Laptop,Electronics,Hyderabad,C022,2,45000,34000,0
+2026-05-26,SYN-145-4,Atlas Laptop,Electronics,Warangal,C071,1,45000,34000,1
+2026-05-26,SYN-145-5,Forma Chair,Home and office,Hyderabad,C014,2,12500,7500,0
+2026-05-26,SYN-145-6,Atlas Laptop,Electronics,Warangal,C040,1,45000,34000,0
+2026-05-26,SYN-145-7,Pulse Headset,Accessories,Warangal,C081,1,2900,1400,0
+2026-05-26,SYN-145-8,Nova Phone,Electronics,Hyderabad,C005,3,22000,16500,0
+2026-05-27,SYN-146-0,Pulse Headset,Accessories,Warangal,C060,3,2900,1400,0
+2026-05-27,SYN-146-1,Forma Chair,Home and office,Hyderabad,C090,3,12500,7500,0
+2026-05-27,SYN-146-2,Forma Chair,Home and office,Warangal,C068,3,12500,7500,0
+2026-05-27,SYN-146-3,Pulse Headset,Accessories,Warangal,C062,3,2900,1400,0
+2026-05-27,SYN-146-4,Atlas Laptop,Electronics,Warangal,C040,2,45000,34000,0
+2026-05-27,SYN-146-5,Nova Phone,Electronics,Warangal,C002,1,22000,16500,0
+2026-05-27,SYN-146-6,Nova Phone,Electronics,Warangal,C037,2,22000,16500,0
+2026-05-27,SYN-146-7,Forma Chair,Home and office,Warangal,C039,1,12500,7500,0
+2026-05-27,SYN-146-8,Pulse Headset,Accessories,Hyderabad,C102,1,2900,1400,0
+2026-05-27,SYN-146-9,Nova Phone,Electronics,Warangal,C113,3,22000,16500,0
+2026-05-28,SYN-147-0,Nova Phone,Electronics,Hyderabad,C092,3,22000,16500,0
+2026-05-28,SYN-147-1,Forma Chair,Home and office,Hyderabad,C034,1,12500,7500,0
+2026-05-28,SYN-147-2,Nova Phone,Electronics,Warangal,C037,3,22000,16500,0
+2026-05-28,SYN-147-3,Pulse Headset,Accessories,Warangal,C025,1,2900,1400,0
+2026-05-29,SYN-148-0,Pulse Headset,Accessories,Hyderabad,C082,2,2900,1400,0
+2026-05-29,SYN-148-1,Pulse Headset,Accessories,Warangal,C025,2,2900,1400,1
+2026-05-29,SYN-148-2,Atlas Laptop,Electronics,Hyderabad,C024,1,45000,34000,0
+2026-05-29,SYN-148-3,Nova Phone,Electronics,Warangal,C094,1,22000,16500,0
+2026-05-29,SYN-148-4,Nova Phone,Electronics,Hyderabad,C064,1,22000,16500,0
+2026-05-30,SYN-149-0,Pulse Headset,Accessories,Warangal,C048,2,2900,1400,0
+2026-05-30,SYN-149-1,Atlas Laptop,Electronics,Warangal,C011,1,45000,34000,0
+2026-05-30,SYN-149-2,Forma Chair,Home and office,Hyderabad,C070,2,12500,7500,0
+2026-05-30,SYN-149-3,Pulse Headset,Accessories,Warangal,C107,1,2900,1400,0
+2026-05-30,SYN-149-4,Nova Phone,Electronics,Warangal,C099,2,22000,16500,0
+2026-05-30,SYN-149-5,Atlas Laptop,Electronics,Hyderabad,C059,3,45000,34000,0
+2026-05-31,SYN-150-0,Nova Phone,Electronics,Warangal,C050,3,22000,16500,0
+2026-05-31,SYN-150-1,Pulse Headset,Accessories,Hyderabad,C081,3,2900,1400,0
+2026-05-31,SYN-150-2,Atlas Laptop,Electronics,Warangal,C062,3,45000,34000,0
+2026-05-31,SYN-150-3,Pulse Headset,Accessories,Hyderabad,C111,3,2900,1400,0
+2026-05-31,SYN-150-4,Atlas Laptop,Electronics,Hyderabad,C082,2,45000,34000,0
+2026-05-31,SYN-150-5,Nova Phone,Electronics,Warangal,C075,1,22000,16500,0
+2026-05-31,SYN-150-6,Nova Phone,Electronics,Hyderabad,C006,3,22000,16500,0
+2026-06-01,SYN-151-0,Forma Chair,Home and office,Hyderabad,C048,1,12500,7500,0
+2026-06-01,SYN-151-1,Forma Chair,Home and office,Hyderabad,C088,3,12500,7500,0
+2026-06-01,SYN-151-2,Atlas Laptop,Electronics,Hyderabad,C046,3,45000,34000,0
+2026-06-01,SYN-151-3,Atlas Laptop,Electronics,Hyderabad,C063,1,45000,34000,0
+2026-06-01,SYN-151-4,Pulse Headset,Accessories,Warangal,C094,1,2900,1400,1
+2026-06-01,SYN-151-5,Forma Chair,Home and office,Warangal,C093,1,12500,7500,0
+2026-06-01,SYN-151-6,Atlas Laptop,Electronics,Warangal,C091,2,45000,34000,0
+2026-06-01,SYN-151-7,Forma Chair,Home and office,Hyderabad,C073,1,12500,7500,0
+2026-06-02,SYN-152-0,Pulse Headset,Accessories,Warangal,C036,3,2900,1400,0
+2026-06-02,SYN-152-1,Nova Phone,Electronics,Hyderabad,C068,1,22000,16500,0
+2026-06-02,SYN-152-2,Pulse Headset,Accessories,Warangal,C059,1,2900,1400,0
+2026-06-02,SYN-152-3,Forma Chair,Home and office,Hyderabad,C114,1,12500,7500,0
+2026-06-02,SYN-152-4,Pulse Headset,Accessories,Hyderabad,C042,3,2900,1400,0
+2026-06-02,SYN-152-5,Forma Chair,Home and office,Hyderabad,C068,3,12500,7500,0
+2026-06-02,SYN-152-6,Nova Phone,Electronics,Warangal,C042,2,22000,16500,0
+2026-06-02,SYN-152-7,Atlas Laptop,Electronics,Hyderabad,C067,3,45000,34000,0
+2026-06-02,SYN-152-8,Nova Phone,Electronics,Hyderabad,C112,1,22000,16500,0
+2026-06-03,SYN-153-0,Forma Chair,Home and office,Hyderabad,C013,1,12500,7500,0
+2026-06-03,SYN-153-1,Forma Chair,Home and office,Warangal,C068,3,12500,7500,0
+2026-06-03,SYN-153-2,Pulse Headset,Accessories,Hyderabad,C047,1,2900,1400,0
+2026-06-03,SYN-153-3,Atlas Laptop,Electronics,Hyderabad,C118,1,45000,34000,0
+2026-06-03,SYN-153-4,Atlas Laptop,Electronics,Warangal,C103,3,45000,34000,0
+2026-06-03,SYN-153-5,Forma Chair,Home and office,Warangal,C102,3,12500,7500,0
+2026-06-03,SYN-153-6,Pulse Headset,Accessories,Hyderabad,C094,1,2900,1400,0
+2026-06-03,SYN-153-7,Atlas Laptop,Electronics,Hyderabad,C067,1,45000,34000,0
+2026-06-03,SYN-153-8,Nova Phone,Electronics,Warangal,C025,1,22000,16500,0
+2026-06-03,SYN-153-9,Nova Phone,Electronics,Hyderabad,C072,3,22000,16500,0
+2026-06-04,SYN-154-0,Atlas Laptop,Electronics,Warangal,C087,2,45000,34000,0
+2026-06-04,SYN-154-1,Forma Chair,Home and office,Hyderabad,C022,1,12500,7500,0
+2026-06-04,SYN-154-2,Pulse Headset,Accessories,Hyderabad,C069,3,2900,1400,0
+2026-06-04,SYN-154-3,Pulse Headset,Accessories,Warangal,C071,2,2900,1400,0
+2026-06-05,SYN-155-0,Forma Chair,Home and office,Warangal,C106,3,12500,7500,0
+2026-06-05,SYN-155-1,Nova Phone,Electronics,Hyderabad,C049,3,22000,16500,0
+2026-06-05,SYN-155-2,Pulse Headset,Accessories,Warangal,C058,2,2900,1400,0
+2026-06-05,SYN-155-3,Atlas Laptop,Electronics,Hyderabad,C037,3,45000,34000,1
+2026-06-05,SYN-155-4,Nova Phone,Electronics,Warangal,C001,2,22000,16500,0
+2026-06-06,SYN-156-0,Nova Phone,Electronics,Warangal,C003,3,22000,16500,0
+2026-06-06,SYN-156-1,Nova Phone,Electronics,Hyderabad,C005,2,22000,16500,0
+2026-06-06,SYN-156-2,Nova Phone,Electronics,Warangal,C047,3,22000,16500,0
+2026-06-06,SYN-156-3,Pulse Headset,Accessories,Warangal,C012,3,2900,1400,0
+2026-06-06,SYN-156-4,Nova Phone,Electronics,Hyderabad,C093,2,22000,16500,0
+2026-06-06,SYN-156-5,Nova Phone,Electronics,Warangal,C106,3,22000,16500,0
+2026-06-07,SYN-157-0,Atlas Laptop,Electronics,Warangal,C005,3,45000,34000,0
+2026-06-07,SYN-157-1,Forma Chair,Home and office,Hyderabad,C100,1,12500,7500,0
+2026-06-07,SYN-157-2,Pulse Headset,Accessories,Warangal,C113,2,2900,1400,0
+2026-06-07,SYN-157-3,Atlas Laptop,Electronics,Hyderabad,C096,3,45000,34000,0
+2026-06-07,SYN-157-4,Atlas Laptop,Electronics,Warangal,C007,2,45000,34000,0
+2026-06-07,SYN-157-5,Pulse Headset,Accessories,Hyderabad,C042,3,2900,1400,0
+2026-06-07,SYN-157-6,Nova Phone,Electronics,Hyderabad,C087,3,22000,16500,0
+2026-06-08,SYN-158-0,Forma Chair,Home and office,Hyderabad,C029,2,12500,7500,0
+2026-06-08,SYN-158-1,Forma Chair,Home and office,Hyderabad,C017,2,12500,7500,0
+2026-06-08,SYN-158-2,Atlas Laptop,Electronics,Warangal,C034,1,45000,34000,0
+2026-06-08,SYN-158-3,Forma Chair,Home and office,Hyderabad,C098,1,12500,7500,0
+2026-06-08,SYN-158-4,Nova Phone,Electronics,Warangal,C051,3,22000,16500,0
+2026-06-08,SYN-158-5,Nova Phone,Electronics,Hyderabad,C010,2,22000,16500,0
+2026-06-08,SYN-158-6,Pulse Headset,Accessories,Hyderabad,C015,3,2900,1400,0
+2026-06-08,SYN-158-7,Pulse Headset,Accessories,Warangal,C025,2,2900,1400,0
+2026-06-09,SYN-159-0,Atlas Laptop,Electronics,Warangal,C022,2,45000,34000,0
+2026-06-09,SYN-159-1,Forma Chair,Home and office,Hyderabad,C057,1,12500,7500,0
+2026-06-09,SYN-159-2,Nova Phone,Electronics,Hyderabad,C088,2,22000,16500,0
+2026-06-09,SYN-159-3,Atlas Laptop,Electronics,Hyderabad,C095,1,45000,34000,0
+2026-06-09,SYN-159-4,Nova Phone,Electronics,Warangal,C002,2,22000,16500,0
+2026-06-09,SYN-159-5,Atlas Laptop,Electronics,Warangal,C058,2,45000,34000,1
+2026-06-09,SYN-159-6,Nova Phone,Electronics,Hyderabad,C027,3,22000,16500,0
+2026-06-09,SYN-159-7,Pulse Headset,Accessories,Warangal,C080,3,2900,1400,0
+2026-06-09,SYN-159-8,Atlas Laptop,Electronics,Warangal,C075,3,45000,34000,0
+2026-06-10,SYN-160-0,Pulse Headset,Accessories,Hyderabad,C008,2,2900,1400,0
+2026-06-10,SYN-160-1,Pulse Headset,Accessories,Hyderabad,C060,3,2900,1400,0
+2026-06-10,SYN-160-2,Atlas Laptop,Electronics,Warangal,C085,2,45000,34000,0
+2026-06-10,SYN-160-3,Pulse Headset,Accessories,Hyderabad,C003,2,2900,1400,0
+2026-06-10,SYN-160-4,Forma Chair,Home and office,Hyderabad,C049,3,12500,7500,0
+2026-06-10,SYN-160-5,Atlas Laptop,Electronics,Warangal,C063,3,45000,34000,0
+2026-06-10,SYN-160-6,Nova Phone,Electronics,Hyderabad,C065,2,22000,16500,0
+2026-06-10,SYN-160-7,Atlas Laptop,Electronics,Hyderabad,C032,3,45000,34000,0
+2026-06-10,SYN-160-8,Forma Chair,Home and office,Warangal,C096,1,12500,7500,1
+2026-06-10,SYN-160-9,Pulse Headset,Accessories,Warangal,C081,2,2900,1400,0
+2026-06-11,SYN-161-0,Pulse Headset,Accessories,Hyderabad,C081,2,2900,1400,0
+2026-06-11,SYN-161-1,Atlas Laptop,Electronics,Warangal,C029,1,45000,34000,0
+2026-06-11,SYN-161-2,Forma Chair,Home and office,Hyderabad,C012,3,12500,7500,0
+2026-06-11,SYN-161-3,Nova Phone,Electronics,Warangal,C031,3,22000,16500,0
+2026-06-12,SYN-162-0,Pulse Headset,Accessories,Warangal,C058,3,2900,1400,0
+2026-06-12,SYN-162-1,Nova Phone,Electronics,Hyderabad,C111,1,22000,16500,0
+2026-06-12,SYN-162-2,Nova Phone,Electronics,Warangal,C117,1,22000,16500,0
+2026-06-12,SYN-162-3,Nova Phone,Electronics,Warangal,C009,3,22000,16500,0
+2026-06-12,SYN-162-4,Atlas Laptop,Electronics,Hyderabad,C041,1,45000,34000,0
+2026-06-13,SYN-163-0,Pulse Headset,Accessories,Warangal,C053,2,2900,1400,0
+2026-06-13,SYN-163-1,Pulse Headset,Accessories,Hyderabad,C100,1,2900,1400,0
+2026-06-13,SYN-163-2,Nova Phone,Electronics,Hyderabad,C098,3,22000,16500,0
+2026-06-13,SYN-163-3,Nova Phone,Electronics,Hyderabad,C030,3,22000,16500,1
+2026-06-13,SYN-163-4,Atlas Laptop,Electronics,Warangal,C018,3,45000,34000,0
+2026-06-13,SYN-163-5,Forma Chair,Home and office,Warangal,C024,2,12500,7500,0
+2026-06-14,SYN-164-0,Nova Phone,Electronics,Hyderabad,C025,1,22000,16500,1
+2026-06-14,SYN-164-1,Atlas Laptop,Electronics,Warangal,C053,1,45000,34000,0
+2026-06-14,SYN-164-2,Nova Phone,Electronics,Hyderabad,C009,1,22000,16500,0
+2026-06-14,SYN-164-3,Forma Chair,Home and office,Warangal,C089,2,12500,7500,0
+2026-06-14,SYN-164-4,Nova Phone,Electronics,Warangal,C052,1,22000,16500,0
+2026-06-14,SYN-164-5,Forma Chair,Home and office,Warangal,C051,3,12500,7500,0
+2026-06-14,SYN-164-6,Atlas Laptop,Electronics,Hyderabad,C058,2,45000,34000,0
+2026-06-15,SYN-165-0,Atlas Laptop,Electronics,Hyderabad,C067,3,45000,34000,0
+2026-06-15,SYN-165-1,Atlas Laptop,Electronics,Warangal,C067,3,45000,34000,0
+2026-06-15,SYN-165-2,Nova Phone,Electronics,Warangal,C057,2,22000,16500,0
+2026-06-15,SYN-165-3,Pulse Headset,Accessories,Warangal,C022,2,2900,1400,0
+2026-06-15,SYN-165-4,Atlas Laptop,Electronics,Hyderabad,C060,3,45000,34000,0
+2026-06-15,SYN-165-5,Atlas Laptop,Electronics,Hyderabad,C100,3,45000,34000,0
+2026-06-15,SYN-165-6,Nova Phone,Electronics,Warangal,C053,2,22000,16500,0
+2026-06-15,SYN-165-7,Nova Phone,Electronics,Warangal,C076,3,22000,16500,0
+2026-06-16,SYN-166-0,Forma Chair,Home and office,Hyderabad,C033,2,12500,7500,0
+2026-06-16,SYN-166-1,Nova Phone,Electronics,Hyderabad,C012,1,22000,16500,0
+2026-06-16,SYN-166-2,Pulse Headset,Accessories,Hyderabad,C068,3,2900,1400,0
+2026-06-16,SYN-166-3,Nova Phone,Electronics,Warangal,C071,2,22000,16500,0
+2026-06-16,SYN-166-4,Nova Phone,Electronics,Warangal,C073,3,22000,16500,0
+2026-06-16,SYN-166-5,Nova Phone,Electronics,Hyderabad,C023,3,22000,16500,0
+2026-06-16,SYN-166-6,Pulse Headset,Accessories,Warangal,C094,2,2900,1400,0
+2026-06-16,SYN-166-7,Nova Phone,Electronics,Hyderabad,C116,1,22000,16500,0
+2026-06-16,SYN-166-8,Atlas Laptop,Electronics,Warangal,C002,2,45000,34000,0
+2026-06-17,SYN-167-0,Forma Chair,Home and office,Hyderabad,C078,2,12500,7500,0
+2026-06-17,SYN-167-1,Forma Chair,Home and office,Warangal,C053,2,12500,7500,0
+2026-06-17,SYN-167-2,Atlas Laptop,Electronics,Hyderabad,C113,3,45000,34000,0
+2026-06-17,SYN-167-3,Nova Phone,Electronics,Hyderabad,C024,1,22000,16500,0
+2026-06-17,SYN-167-4,Pulse Headset,Accessories,Hyderabad,C019,1,2900,1400,0
+2026-06-17,SYN-167-5,Pulse Headset,Accessories,Warangal,C118,1,2900,1400,0
+2026-06-17,SYN-167-6,Forma Chair,Home and office,Hyderabad,C021,3,12500,7500,0
+2026-06-17,SYN-167-7,Nova Phone,Electronics,Warangal,C096,3,22000,16500,0
+2026-06-17,SYN-167-8,Atlas Laptop,Electronics,Hyderabad,C099,2,45000,34000,0
+2026-06-17,SYN-167-9,Forma Chair,Home and office,Hyderabad,C098,2,12500,7500,0
+2026-06-18,SYN-168-0,Atlas Laptop,Electronics,Warangal,C061,1,45000,34000,0
+2026-06-18,SYN-168-1,Pulse Headset,Accessories,Warangal,C068,2,2900,1400,0
+2026-06-18,SYN-168-2,Nova Phone,Electronics,Hyderabad,C014,3,22000,16500,0
+2026-06-18,SYN-168-3,Atlas Laptop,Electronics,Warangal,C093,3,45000,34000,0
+2026-06-19,SYN-169-0,Pulse Headset,Accessories,Warangal,C078,2,2900,1400,0
+2026-06-19,SYN-169-1,Pulse Headset,Accessories,Hyderabad,C079,3,2900,1400,0
+2026-06-19,SYN-169-2,Forma Chair,Home and office,Warangal,C104,1,12500,7500,0
+2026-06-19,SYN-169-3,Nova Phone,Electronics,Warangal,C025,1,22000,16500,0
+2026-06-19,SYN-169-4,Forma Chair,Home and office,Hyderabad,C095,1,12500,7500,0
+2026-06-20,SYN-170-0,Forma Chair,Home and office,Warangal,C006,2,12500,7500,0
+2026-06-20,SYN-170-1,Nova Phone,Electronics,Hyderabad,C082,1,22000,16500,0
+2026-06-20,SYN-170-2,Pulse Headset,Accessories,Hyderabad,C040,2,2900,1400,0
+2026-06-20,SYN-170-3,Pulse Headset,Accessories,Hyderabad,C015,3,2900,1400,0
+2026-06-20,SYN-170-4,Forma Chair,Home and office,Hyderabad,C107,1,12500,7500,0
+2026-06-20,SYN-170-5,Pulse Headset,Accessories,Warangal,C118,2,2900,1400,0
+2026-06-21,SYN-171-0,Nova Phone,Electronics,Warangal,C020,3,22000,16500,0
+2026-06-21,SYN-171-1,Pulse Headset,Accessories,Warangal,C101,2,2900,1400,0
+2026-06-21,SYN-171-2,Atlas Laptop,Electronics,Warangal,C073,3,45000,34000,0
+2026-06-21,SYN-171-3,Atlas Laptop,Electronics,Hyderabad,C074,3,45000,34000,0
+2026-06-21,SYN-171-4,Pulse Headset,Accessories,Hyderabad,C020,2,2900,1400,0
+2026-06-21,SYN-171-5,Pulse Headset,Accessories,Warangal,C081,3,2900,1400,0
+2026-06-21,SYN-171-6,Forma Chair,Home and office,Hyderabad,C077,1,12500,7500,0
+2026-06-22,SYN-172-0,Pulse Headset,Accessories,Warangal,C091,1,2900,1400,0
+2026-06-22,SYN-172-1,Atlas Laptop,Electronics,Warangal,C113,1,45000,34000,0
+2026-06-22,SYN-172-2,Pulse Headset,Accessories,Hyderabad,C068,2,2900,1400,0
+2026-06-22,SYN-172-3,Pulse Headset,Accessories,Hyderabad,C100,1,2900,1400,0
+2026-06-22,SYN-172-4,Forma Chair,Home and office,Hyderabad,C103,2,12500,7500,0
+2026-06-22,SYN-172-5,Nova Phone,Electronics,Hyderabad,C044,2,22000,16500,0
+2026-06-22,SYN-172-6,Pulse Headset,Accessories,Warangal,C019,1,2900,1400,0
+2026-06-22,SYN-172-7,Nova Phone,Electronics,Hyderabad,C093,1,22000,16500,0
+2026-06-23,SYN-173-0,Atlas Laptop,Electronics,Hyderabad,C040,1,45000,34000,0
+2026-06-23,SYN-173-1,Atlas Laptop,Electronics,Warangal,C060,1,45000,34000,0
+2026-06-23,SYN-173-2,Pulse Headset,Accessories,Hyderabad,C074,2,2900,1400,0
+2026-06-23,SYN-173-3,Nova Phone,Electronics,Warangal,C026,1,22000,16500,0
+2026-06-23,SYN-173-4,Pulse Headset,Accessories,Warangal,C086,1,2900,1400,0
+2026-06-23,SYN-173-5,Nova Phone,Electronics,Warangal,C015,1,22000,16500,0
+2026-06-23,SYN-173-6,Atlas Laptop,Electronics,Hyderabad,C070,2,45000,34000,0
+2026-06-23,SYN-173-7,Pulse Headset,Accessories,Hyderabad,C091,2,2900,1400,0
+2026-06-23,SYN-173-8,Nova Phone,Electronics,Hyderabad,C040,3,22000,16500,0
+2026-06-24,SYN-174-0,Forma Chair,Home and office,Hyderabad,C017,1,12500,7500,0
+2026-06-24,SYN-174-1,Atlas Laptop,Electronics,Hyderabad,C050,1,45000,34000,0
+2026-06-24,SYN-174-2,Forma Chair,Home and office,Hyderabad,C091,3,12500,7500,0
+2026-06-24,SYN-174-3,Forma Chair,Home and office,Warangal,C040,2,12500,7500,0
+2026-06-24,SYN-174-4,Atlas Laptop,Electronics,Warangal,C073,1,45000,34000,0
+2026-06-24,SYN-174-5,Forma Chair,Home and office,Hyderabad,C059,2,12500,7500,0
+2026-06-24,SYN-174-6,Forma Chair,Home and office,Warangal,C030,1,12500,7500,0
+2026-06-24,SYN-174-7,Pulse Headset,Accessories,Warangal,C051,1,2900,1400,0
+2026-06-24,SYN-174-8,Pulse Headset,Accessories,Warangal,C059,2,2900,1400,1
+2026-06-24,SYN-174-9,Forma Chair,Home and office,Hyderabad,C045,2,12500,7500,0
+2026-06-25,SYN-175-0,Nova Phone,Electronics,Warangal,C099,2,22000,16500,0
+2026-06-25,SYN-175-1,Nova Phone,Electronics,Hyderabad,C052,3,22000,16500,0
+2026-06-25,SYN-175-2,Pulse Headset,Accessories,Hyderabad,C102,2,2900,1400,0
+2026-06-25,SYN-175-3,Forma Chair,Home and office,Warangal,C031,3,12500,7500,0
+2026-06-26,SYN-176-0,Nova Phone,Electronics,Warangal,C050,1,22000,16500,0
+2026-06-26,SYN-176-1,Forma Chair,Home and office,Warangal,C073,2,12500,7500,0
+2026-06-26,SYN-176-2,Nova Phone,Electronics,Hyderabad,C085,3,22000,16500,0
+2026-06-26,SYN-176-3,Forma Chair,Home and office,Hyderabad,C076,3,12500,7500,0
+2026-06-26,SYN-176-4,Atlas Laptop,Electronics,Warangal,C023,2,45000,34000,0
+2026-06-27,SYN-177-0,Atlas Laptop,Electronics,Hyderabad,C088,3,45000,34000,0
+2026-06-27,SYN-177-1,Forma Chair,Home and office,Warangal,C064,3,12500,7500,0
+2026-06-27,SYN-177-2,Atlas Laptop,Electronics,Hyderabad,C105,1,45000,34000,0
+2026-06-27,SYN-177-3,Atlas Laptop,Electronics,Hyderabad,C085,1,45000,34000,0
+2026-06-27,SYN-177-4,Pulse Headset,Accessories,Warangal,C079,3,2900,1400,0
+2026-06-27,SYN-177-5,Nova Phone,Electronics,Warangal,C039,3,22000,16500,0
+2026-06-28,SYN-178-0,Pulse Headset,Accessories,Warangal,C092,2,2900,1400,0
+2026-06-28,SYN-178-1,Atlas Laptop,Electronics,Warangal,C109,1,45000,34000,0
+2026-06-28,SYN-178-2,Atlas Laptop,Electronics,Warangal,C116,3,45000,34000,0
+2026-06-28,SYN-178-3,Atlas Laptop,Electronics,Warangal,C015,2,45000,34000,0
+2026-06-28,SYN-178-4,Nova Phone,Electronics,Warangal,C090,3,22000,16500,0
+2026-06-28,SYN-178-5,Pulse Headset,Accessories,Warangal,C052,2,2900,1400,0
+2026-06-28,SYN-178-6,Nova Phone,Electronics,Hyderabad,C061,1,22000,16500,0
+2026-06-29,SYN-179-0,Forma Chair,Home and office,Warangal,C108,2,12500,7500,0
+2026-06-29,SYN-179-1,Nova Phone,Electronics,Hyderabad,C002,1,22000,16500,0
+2026-06-29,SYN-179-2,Nova Phone,Electronics,Warangal,C085,2,22000,16500,0
+2026-06-29,SYN-179-3,Nova Phone,Electronics,Hyderabad,C018,3,22000,16500,0
+2026-06-29,SYN-179-4,Forma Chair,Home and office,Warangal,C080,1,12500,7500,0
+2026-06-29,SYN-179-5,Forma Chair,Home and office,Warangal,C050,2,12500,7500,0
+2026-06-29,SYN-179-6,Forma Chair,Home and office,Hyderabad,C074,2,12500,7500,0
+2026-06-29,SYN-179-7,Nova Phone,Electronics,Warangal,C053,3,22000,16500,0
